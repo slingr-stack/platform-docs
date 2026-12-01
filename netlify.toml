@@ -23,18 +23,6 @@
 [context.next.environment]
   HUGO_ENV = "next"
 
-[[plugins]]
-  package = "netlify-plugin-submit-sitemap"
-
-	[plugins.inputs]
-    baseUrl = "https://main--relaxed-stroopwafel-0e60d7.netlify.app/"
-    sitemapPath = "/sitemap.xml"
-    ignorePeriod = 0
-    providers = [
-      "google",
-      "yandex"
-    ]
-
 [dev]
   framework = "#custom"
   command = "npm run start"

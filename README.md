@@ -30,6 +30,10 @@ Hugo is an open-source static site generator designed to help developers build f
 
 Overall, Hugo is a powerful tool for creating websites, blogs, documentation, and more. Its speed, simplicity, and flexibility make it a favored choice among web developers and content creators who prioritize performance and ease of use in their projects.
 
+### Search engine indexing
+
+The generated site and its static HTML files use `noindex, nofollow`. Crawlers must be allowed to access the pages to see this directive; the site does not generate or submit a sitemap. Apply the same build and ensure crawler access on every domain where the site is published.
+
 ### Theme selected
 
 The theme we selected for the project is called Doks and you can find it documentation [here.](https://getdoks.org/)
