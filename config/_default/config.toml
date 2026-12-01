@@ -6,6 +6,7 @@ disableHugoGeneratorInject = false
 enableEmoji = true
 enableGitInfo = false
 enableRobotsTXT = true
+disableKinds = ["sitemap"]
 pagination.size = 7
 rssLimit = 10
 
@@ -17,7 +18,7 @@ disableLanguages = ["de", "nl"]
 # add redirects/headers
 [outputs]
 home = ["HTML", "RSS", "REDIRECTS", "HEADERS"]
-section = ["HTML", "RSS", "SITEMAP"]
+section = ["HTML", "RSS"]
 
 # remove .{ext} from text/netlify
 [mediaTypes."text/netlify"]
@@ -38,24 +39,10 @@ baseName = "_headers"
 isPlainText = true
 notAlternative = true
 
-# add output format for section sitemap.xml
-[outputFormats.SITEMAP]
-mediaType = "application/xml"
-baseName = "sitemap"
-isHTML = false
-isPlainText = true
-noUgly = true
-rel  = "sitemap"
-
 [caches]
   [caches.getjson]
     dir = ":cacheDir/:project"
     maxAge = "10s"
-
-[sitemap]
-  changefreq = "weekly"
-  filename = "sitemap.xml"
-  priority = 0.5
 
 [taxonomies]
   contributor = "contributors"
