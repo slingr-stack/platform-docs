@@ -3,8 +3,8 @@
 ## Homepage
 title = "Slingr"
 titleSeparator = "-"
-titleAddition = "Slingr Docs"
-description = "Slingr Documentation"
+titleAddition = "Legacy Platform Docs"
+description = "Documentation for the legacy Slingr platform, kept online for existing applications."
 
 ## Documentation
 # docsVersion = "0.3"
@@ -13,7 +13,7 @@ description = "Slingr Documentation"
 images = ["slingr-docs-og.png"]
 ogLocale = "en_US"
 domainTLD = "platform-docs.slingr.io"
-titleHome = "Slingr Docs"
+titleHome = "Slingr Legacy Platform Docs"
 
 ## Twitter Cards
 twitterSite = ""
