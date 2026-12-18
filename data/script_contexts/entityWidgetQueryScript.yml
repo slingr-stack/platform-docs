@@ -5,7 +5,7 @@ params:
       Allows to build more complex quieries easily.
 returnType: object
 returnDescription: |
-  Return query parameter or queryMap. The query map object used to filter records. Check the [Query language]({{site.baseurl}}/app-development-query-language.html) documentation for the query map version.
+  Return query parameter or queryMap. The query map object used to filter records. Check the [Query language](/dev-reference/queries/query-language/) documentation for the query map version.
 samples:
   - title: Filter using query
     code: |

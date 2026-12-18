@@ -14,7 +14,7 @@ weight: 79
 
 ## **Overview**
 
-The flow designer is a visual drag-and-drop editor designed to simplify the creation and editing of flows within a Slingr app. To access it, follow these steps:
+The flow designer is a visual drag-and-drop editor designed to simplify the creation and editing of flows within a Legacy Platform app. To access it, follow these steps:
 
 1. Navigate to the **`Builder`** section of your app.
 2. Look for a property that supports flows as an alternative.

@@ -7,7 +7,7 @@ draft: false
 images: []
 menu:
   docs:
-    parent: "extending-platform"
+    parent: "extending-legacy platform"
 toc: true
 weight: 10
 ---

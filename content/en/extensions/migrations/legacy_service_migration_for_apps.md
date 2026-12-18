@@ -1,6 +1,6 @@
 ---
 title: "Migration"
-description: "Here we will describe how to perform the migration task from endpoints to packages and services for Slingr apps. For App Developers"
+description: "Here we will describe how to perform the migration task from endpoints to packages and services for Legacy Platform apps. For App Developers"
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2020-11-16T13:59:39+01:00
 draft: false
@@ -14,7 +14,7 @@ weight: 50
 
 ## Summary
 
-Here we will describe how to perform the migration from a legacy service to packages and services for Slingr apps.
+Here we will describe how to perform the migration from a legacy service to packages and services for Legacy Platform apps.
 
 For this example case we will use the application "test1" in its "dev" environment: <https://test1.slingrs.io/dev/builder/> . And the endpoint we will migrate will be "PandaDoc" with version v3.8.4.
 
@@ -22,7 +22,7 @@ For this example case we will use the application "test1" in its "dev" environme
 
 Before we can start the migration task we need:
 
-- Have a Developer account on Slingr.
+- Have a Developer account on Legacy Platform.
 
 - Have permissions to access the builder in the app to be migrated.
 

@@ -49,7 +49,7 @@ These settings form the foundation of the service configuration. Below, you'll f
 
 - **`label`**: This represents the visible name assigned to the service.
 - **`name`**: The internal identifier of the service, determining its service type. Typically in lowercase with hyphens.
-- **`apiVersion`**: Specifies the API version for communication with the Slingr Platform. Currently, the only valid value is **`v1`**.
+- **`apiVersion`**: Specifies the API version for communication with the Legacy Platform Platform. Currently, the only valid value is **`v1`**.
 - **`configurationType`**: Indicates whether the configuration applies per app or at the user-level. The following options are available:
   - **`GLOBAL`**: Select this option if the service configuration is exclusive to the app level (within the app builder).
 - **`configurationHelpUrl`**: An optional URL providing documentation related to service configuration.
@@ -88,7 +88,7 @@ Within this section, you can define different profiles for a single service. Ess
 In addition to these settings, there are other configuration options available for the service's deployment:
 
 - **`allowMultipleInstances`**: This can be set to **`true`** or **`false`**. When set to **`true`**, multiple instances of the service can be configured. Requests will be distributed among instances, so the service should not maintain any instance-specific state. For greater reliability, consider setting this to **`false`**, enabling it only when scaling is necessary and when instance statelessness is ensured.
-- **`type`**: Indicates the technology used for the service. This information enables the platform to perform the appropriate build for the service. Possible values include: **`java`**, **`java8`**, **`java11`**, and **`nodejs`**.
+- **`type`**: Indicates the technology used for the service. This information enables the legacy platform to perform the appropriate build for the service. Possible values include: **`java`**, **`java8`**, **`java11`**, and **`nodejs`**.
 
 ## **Descriptor file stores**
 
@@ -839,7 +839,7 @@ Options:
 
 - **`allowToSelectDirection`**: If set to **`true`**, a button group will be displayed, allowing the selection of one of three possible values:
   - **`App to Service`**: Changes in the app are synchronized to the service.
-  - **`Service to App`**: Changes on the service side must be synced to the Slingr app.
+  - **`Service to App`**: Changes on the service side must be synced to the Legacy Platform app.
   - **`Both`**: If **`allowToSelectDirection`** is **`false`**, the **`defaultDirection`** field is required.
 - **`defaultDirection`**: This field indicates the default synchronization direction. It can be set to **`appToService`**, **`serviceToApp`**, or **`both`**.
 - **`recordNameField`**: Specifies which of the root fields will be used in the entity as the record name. This value is only used when clicking the **`Create entity`** button.

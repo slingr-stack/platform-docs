@@ -14,7 +14,7 @@ weight: 40
 
 To access the app, whether through the UI or the REST API, you must possess a valid user account created within the app. Alternatively, you can create an account through an [Identity Provider]({{<ref "/dev-reference/security/single-sign-on.md">}}).
 
-User records are maintained within the system entity **`System > Users`**. This entity is generated and managed by the platform. While the metadata associated with this entity cannot be altered, it can be extended through custom configurations such as entity fields and actions.
+User records are maintained within the system entity **`System > Users`**. This entity is generated and managed by the legacy platform. While the metadata associated with this entity cannot be altered, it can be extended through custom configurations such as entity fields and actions.
 
 User management can be performed from various locations. In the app builder, user management is available under **`Security > Users`**. Within the app monitor, this function resides in the **`Users`** section. Additionally, during app runtime, users with sufficient permissions can manage users using the **`Manage Users`** menu item in the secondary menu.
 
@@ -48,7 +48,7 @@ This section pertains to settings associated with user session authentication.
 
 #### Password
 
-This refers to the password utilized by the user to log in using the default Slingr identity provider.
+This refers to the password utilized by the user to log in using the default Legacy Platform identity provider.
 
 When creating a new user, the **`Generate Password`** flag can be selected to automatically generate a password.
 

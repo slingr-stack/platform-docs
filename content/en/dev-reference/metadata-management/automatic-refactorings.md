@@ -12,7 +12,7 @@ toc: true
 weight: 12
 ---
 
-As detailed in the [Development Process]({{<ref "/dev-reference/metadata-management/development-process.md">}}), Slingr simplifies the adoption of agile methodologies for app development. Automatic refactorings are an instrumental feature in this regard, greatly facilitating the evolution of your app.
+As detailed in the [Development Process]({{<ref "/dev-reference/metadata-management/development-process.md">}}), Legacy Platform simplifies the adoption of agile methodologies for app development. Automatic refactorings are an instrumental feature in this regard, greatly facilitating the evolution of your app.
 
 When you introduce changes to your app, we strive to propagate these changes systematically, minimizing the need for manual adjustments across multiple areas. The following are examples of automatic refactorings:
 

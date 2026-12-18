@@ -1,6 +1,6 @@
 ---
 title: "Apps REST API"
-description: "General documentation for the automatic generated REST API for Slingr apps. Security and authentication. Data manipulation."
+description: "General documentation for the automatic generated REST API for Legacy Platform apps. Security and authentication. Data manipulation."
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2020-11-16T13:59:39+01:00
 draft: false
@@ -12,11 +12,11 @@ toc: true
 weight: 141
 ---
 
-The Slingr API provides a versatile means of interacting with your app's data, executing actions, checking job statuses, reviewing logs, and more, all via a straightforward REST interface. Essentially, anything that can be accomplished through the app's user interface can also be achieved using these web services.
+The Legacy Platform API provides a versatile means of interacting with your app's data, executing actions, checking job statuses, reviewing logs, and more, all via a straightforward REST interface. Essentially, anything that can be accomplished through the app's user interface can also be achieved using these web services.
 
-The Slingr API adheres to REST principles, although there may be some variations. Our primary data format is JSON.
+The Legacy Platform API adheres to REST principles, although there may be some variations. Our primary data format is JSON.
 
-To access the Slingr API, you can make requests to the following endpoint:
+To access the Legacy Platform API, you can make requests to the following endpoint:
 
 ```
 https://<appName>.slingrs.io/<env>/runtime/api
@@ -40,7 +40,7 @@ All API requests should include the following headers:
 
 ## **General error codes**
 
-Here is a list of common HTTP status codes used in the Slingr API along with their descriptions:
+Here is a list of common HTTP status codes used in the Legacy Platform API along with their descriptions:
 
 | HTTP Status Code | Description |
 | --- | --- |
@@ -57,7 +57,7 @@ For specific details on errors related to each API method, please refer to the d
 
 ## **Authentication**
 
-Before you can make requests to the Slingr API, you must log in and obtain a valid token. Follow the steps below to acquire and utilize the token.
+Before you can make requests to the Legacy Platform API, you must log in and obtain a valid token. Follow the steps below to acquire and utilize the token.
 
 To obtain a token, make a POST request to the following URL:
 
@@ -116,7 +116,7 @@ GET /data/companies
 
 Be aware that tokens have a limited lifespan, typically expiring after 8 hours of inactivity. However, they may expire sooner due to maintenance or other internal tasks. If your token expires, you will receive a **`401`** error, indicating that you need to log in again.
 
-Please ensure the security and confidentiality of your access token, as it provides authentication to your Slingr account.
+Please ensure the security and confidentiality of your access token, as it provides authentication to your Legacy Platform account.
 
 ### Impersonating other users
 
@@ -2547,7 +2547,7 @@ GET /data/companies/auditLogs?_size=2
 
 ### Files handling
 
-Slingr apps offer the capability to store various types of files that can later be downloaded, shared, or linked to fields within records.
+Legacy Platform apps offer the capability to store various types of files that can later be downloaded, shared, or linked to fields within records.
 
 When you need to reference a file within a record using a file field, it's a typical practice to upload the file first. Once you obtain the unique ID of the uploaded file, you can then set it as the value of the corresponding file field in your record.
 

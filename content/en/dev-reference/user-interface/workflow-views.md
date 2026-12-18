@@ -78,7 +78,7 @@ Enabling this option enables sorting of records through drag-and-drop within the
 The following settings must be configured when this option is enabled:
 
 - **`Rank Field`**: The rank field utilized for sorting records in the column.
-- **`Rank Type`**: Specifies how ranking will be performed. **`Auto`** defers the decision to the platform, permitting records to be moved to any position. Select **`Manual`** to have more control and use a script to define ranking rules. This is beneficial for imposing restrictions or special rules. For example, if issues have dependencies, tasks with dependencies on other tasks cannot be above those dependent tasks. If **`Manual`** is selected, a script must be provided for context:
+- **`Rank Type`**: Specifies how ranking will be performed. **`Auto`** defers the decision to the legacy platform, permitting records to be moved to any position. Select **`Manual`** to have more control and use a script to define ranking rules. This is beneficial for imposing restrictions or special rules. For example, if issues have dependencies, tasks with dependencies on other tasks cannot be above those dependent tasks. If **`Manual`** is selected, a script must be provided for context:
 
   ##### Parameters
 

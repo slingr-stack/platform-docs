@@ -1,5 +1,5 @@
 ---
-title: "Slingr tooltip"
+title: "Legacy Platform tooltip"
 description: "Detailed explanation of the slingr tooltip component and it's settings."
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2020-11-16T13:59:39+01:00

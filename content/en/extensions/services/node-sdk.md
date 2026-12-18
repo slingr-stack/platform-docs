@@ -27,7 +27,7 @@ If you've chosen to use the skeleton service, there are a few adjustments you ma
 The **`package.json`** file contains several elements that you might need to modify:
 
 - **`name`**: This is a user-friendly name for your service.
-- **`version`**: This indicates the version of your service. You can leave it as **`1.0.0`** since this version isn't related to the versions registered in Slingr; Slingr employs the tags in your repository instead.
+- **`version`**: This indicates the version of your service. You can leave it as **`1.0.0`** since this version isn't related to the versions registered in Legacy Platform; Legacy Platform employs the tags in your repository instead.
 - **`description`**: Provide a description for what this service is all about.
 - **`scripts`**: This section allows you to set up execution scripts for your services or tests.
 - **`keywords`**: You can specify keywords relevant to your service here.
@@ -37,7 +37,7 @@ The **`package.json`** file contains several elements that you might need to mod
 The **`appService.json`** file contains at least two fields that require updates:
 
 - **`label`**: This is the user-friendly name of the service.
-- **`name`**: This is the internal service name, and it must correspond with the name you use to register the service in Slingr.
+- **`name`**: This is the internal service name, and it must correspond with the name you use to register the service in Legacy Platform.
 
 For a better understanding of the other settings, refer to the [Services Features]({{<ref "/extensions/services/common.md" >}}) section.
 
@@ -177,7 +177,7 @@ To ensure secure access to your services, it's advisable to incorporate a form o
 
 ### File handling
 
-The app provides utilities within the **`files`** property to facilitate the uploading and downloading of files. Depending on whether you intend to process these actions synchronously or asynchronously, you can either **`await`** the service or manage the response within the **`then()`** block. Subsequently, you can dispatch an event to the platform.
+The app provides utilities within the **`files`** property to facilitate the uploading and downloading of files. Depending on whether you intend to process these actions synchronously or asynchronously, you can either **`await`** the service or manage the response within the **`then()`** block. Subsequently, you can dispatch an event to the legacy platform.
 
 Both scenarios are illustrated below:
 
@@ -187,7 +187,7 @@ svc.functions.asyncDownloadFileFromService = async (serviceRequest) => {
     svc.files.download(file.id).then(
         (res) => {
             svc.logger.info('File download has completed!');
-            //In this case we return res.toString() because we know the file being downloaded is a .txt. Its not recommended to return the plain buffer to the platform.
+            //In this case we return res.toString() because we know the file being downloaded is a .txt. Its not recommended to return the plain buffer to the legacy platform.
             svc.events.send('onDownloadComplete', res.toString(), serviceRequest.id)
         }
     );
@@ -198,7 +198,7 @@ svc.functions.syncDownloadFileFromService = async (serviceRequest) => {
     const file = serviceRequest.params;
     var fileResponse = await service.files.download(file.id);
     svc.logger.info('File download has completed!');
-    //In this case we return res.toString() because we know the file being downloaded is a .txt. Its not recommended to return the plain buffer to the platform.
+    //In this case we return res.toString() because we know the file being downloaded is a .txt. Its not recommended to return the plain buffer to the legacy platform.
     return { fileContents: fileResponse.toString() }
 };
 
@@ -210,7 +210,7 @@ svc.functions.uploadFileSyncFromService = async (serviceRequest) => {
     } catch (error) {
         svc.logger.error('Couldn\'t download the file from [' + fileUrl + '].', error);
     }
-    //And upload it to the platform
+    //And upload it to the legacy platform
     var fileInfo = await service.files.upload('somefile.pdf', downloadResponse.data);
     //The info is returned to the app synchronously
     return fileInfo;
@@ -222,7 +222,7 @@ svc.functions.uploadFileAsyncFromService = (serviceRequest) => {
     //We download the dummy file from an HTTP request
     svc.httpModule.get(fileUrl).then(
         (downloadResponse) => {
-            //And upload it to the platform
+            //And upload it to the legacy platform
             svc.files.upload('somefile.pdf', downloadResponse.data).then(
                 (fileInfo) => {
                     //In this case, the info will be sent asynchronously via events
@@ -230,7 +230,7 @@ svc.functions.uploadFileAsyncFromService = (serviceRequest) => {
                 }
             ).catch(
                 (err) => {
-                    svc.logger.error('Couldn\'t upload the file to platform.', err);
+                    svc.logger.error('Couldn\'t upload the file to legacy platform.', err);
                 }
             );
         }
@@ -240,7 +240,7 @@ svc.functions.uploadFileAsyncFromService = (serviceRequest) => {
         }
     );
 
-    return { msg: 'A file will be downloaded and then uploaded to the platform. This processing will be made asynchronously. An event will be fired when the download/upload is complete.' }
+    return { msg: 'A file will be downloaded and then uploaded to the legacy platform. This processing will be made asynchronously. An event will be fired when the download/upload is complete.' }
 };
 ```
 <br>
@@ -385,5 +385,5 @@ Please note that we are making the assumption that you are utilizing the skeleto
 
 ## **Additional examples**
 
-The Slingr platform boasts an array of pre-developed services, providing numerous features within the service framework. To explore further functionalities within the service framework, consider browsing through [this repository](https://github.com/slingr-stack).
+The Legacy Platform boasts an array of pre-developed services, providing numerous features within the service framework. To explore further functionalities within the service framework, consider browsing through [this repository](https://github.com/slingr-stack).
 

@@ -711,7 +711,7 @@ methods:
     immediately. This means it follows the re-entrant lock concept.
 
     You should always release the lock using <<sys.data.unlock()>> and you should do that in a `finally` block
-    to make sure that happens. However, in case you forget to do it, the platform will free the locks at
+    to make sure that happens. However, in case you forget to do it, the legacy platform will free the locks at
     the end of the script execution if that was not done before.
 
     **Important!** The lock will be kept for a maximum of 30 minutes, then it will be automatically released.
@@ -758,7 +758,7 @@ methods:
     immediately. This means it follows the re-entrant lock concept.
 
     You should always release the lock using <<sys.data.unlock()>> and you should do that in a `finally` block
-    to make sure that happens. However, in case you forget to do it, the platform will free the locks at
+    to make sure that happens. However, in case you forget to do it, the legacy platform will free the locks at
     the end of the script execution if that was not done before.
 
     **Important!** The lock will be kept for a maximum of 30 minutes, then it will be automatically released.
@@ -824,7 +824,7 @@ methods:
 
     You should always release the lock using <<sys.data.unlock()>> and
     you should do that in a `finally` block to make sure that happens. However, in case you forget to do it, the
-    platform will free the locks at the end of the script execution if that was not done before.
+    legacy platform will free the locks at the end of the script execution if that was not done before.
 
     **Important!** The lock will be kept for a maximum of 30 minutes, then it will be automatically released.
   parameters:
@@ -879,7 +879,7 @@ methods:
 
     You should always release the lock using <<sys.data.unlock()>> and
     you should do that in a `finally` block to make sure that happens. However, in case you forget to do it, the
-    platform will free the locks at the end of the script execution if that was not done before.
+    legacy platform will free the locks at the end of the script execution if that was not done before.
 
     **Important!** The lock will be kept for a maximum of 30 minutes, then it will be automatically released.
   parameters:

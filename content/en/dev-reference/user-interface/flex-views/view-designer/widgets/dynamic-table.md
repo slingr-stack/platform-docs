@@ -12,7 +12,7 @@ toc: true
 weight: 103
 ---
 
-This widget allows you to build a **dynamic table** from a script. The platform handles rendering the table, so developers can focus on logic rather than table styling or positioning complexities.
+This widget allows you to build a **dynamic table** from a script. The legacy platform handles rendering the table, so developers can focus on logic rather than table styling or positioning complexities.
 
 {{< notes type="note" >}}
 This widget can only be configured in **[Flex record views]({{<ref "/dev-reference/user-interface/flex-views/flex-record-views">}})**

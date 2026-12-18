@@ -1,6 +1,6 @@
 ---
 title: "Namespaces"
-description: "Documentation for all methods and classes in the Javascript API of the Slingr platform."
+description: "Documentation for all methods and classes in the Javascript API of the Legacy Platform."
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2020-11-16T13:59:39+01:00
 draft: false

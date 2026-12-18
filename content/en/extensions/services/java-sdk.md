@@ -17,7 +17,7 @@ This document will guide through the creation of an service using the Java SDK a
 
 To simplify the creation of a new service, we provide a skeleton service on GitHub. You can fork this repository, which contains the common features required for most services. [Visit the repository here](https://github.com/slingr-stack/skeleton-service).
 
-You can also explore our sample services to understand the features available in the Slingr integrations framework:
+You can also explore our sample services to understand the features available in the Legacy Platform integrations framework:
 
 - [Sample Service](https://github.com/slingr-stack/sample-service)
 - [Sample Node Service](https://github.com/slingr-stack/sample-nodejs-service)
@@ -36,7 +36,7 @@ The **`pom.xml`** contains several elements you might want to adjust:
 
 - **`groupId`**: This specifies your service's group, which could be your company's group.
 - **`artifactId`**: This typically represents your service's name for Maven.
-- **`version`**: This is your service's version. You can leave it as **`1.0-SNAPSHOT`** since Slingr uses repository tags for versioning.
+- **`version`**: This is your service's version. You can leave it as **`1.0-SNAPSHOT`** since Legacy Platform uses repository tags for versioning.
 - **`name`**: This is a human-readable name for your service.
 - **`properties > build.main-class`**: If you modify the package of the main class **`io.sliongr.service.SkeletonService`** (which you probably will), update it to match the package (except for the class **`Runner`**). For example, if your service's main class is **`yourcompany.service.<nameService>`**, update it to **`yourcompany.service.Runner`**.
 
@@ -45,7 +45,7 @@ The **`pom.xml`** contains several elements you might want to adjust:
 The **`appService.json`** file has at least two fields to update:
 
 - **`label`**: This is a user-friendly service name.
-- **`name`**: This is the internal service name used for registration in Slingr.
+- **`name`**: This is the internal service name used for registration in Legacy Platform.
 
 For other settings, refer to the [Service Features documentation]({{<ref "/extensions/services/common.md" >}}).
 
@@ -426,5 +426,5 @@ We are making the assumption that you are utilizing the skeleton service templat
 
 ## **Exploring additional samples**
 
-Numerous services have already been developed for the Slingr platform. Feel free to [browse through them](https://github.com/slingr-stack) to gain insights into the various features offered by the services framework.
+Numerous services have already been developed for the Legacy Platform. Feel free to [browse through them](https://github.com/slingr-stack) to gain insights into the various features offered by the services framework.
 

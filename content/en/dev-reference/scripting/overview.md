@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-description: "The Slingr platform empowers you to leverage JavaScript scripts to define behaviors and processes. This section offers an overview of how scripts can be harnessed to expand the functionality of your app."
+description: "The Legacy Platform empowers you to leverage JavaScript scripts to define behaviors and processes. This section offers an overview of how scripts can be harnessed to expand the functionality of your app."
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2020-11-16T13:59:39+01:00
 draft: false
@@ -16,7 +16,7 @@ weight: 58
 
 Scripts provide a highly flexible means of extending and customizing your apps. While a declarative approach is often preferred, we recognize that in certain situations, it may not be feasible to cover all scenarios. Sometimes, writing a few lines of code is more straightforward than navigating a complex and time-consuming user interface to express certain functionalities in a declarative manner.
 
-The primary objective is for you to write scripts solely to define your application's behavior. You won't need to write boilerplate or infrastructure code. The platform handles these aspects, enabling you to focus on what truly matters: solving problems and delivering business value.
+The primary objective is for you to write scripts solely to define your application's behavior. You won't need to write boilerplate or infrastructure code. The legacy platform handles these aspects, enabling you to focus on what truly matters: solving problems and delivering business value.
 
 This document offers general insights into scripts, but you should consult the documentation to understand the various locations where scripts can be written and how they are employed in each scenario.
 
@@ -32,13 +32,13 @@ Custom libraries empower you to centralize reusable code. This code can be refer
 
 When executing scripts, permissions are not rigorously enforced. For example, if a user has permissions to execute action **`A`** but lacks permissions to access entity **`E`**, yet the script within action **`A`** involves operations on entity **`E`**, this action will still proceed without issue when executed by the user.
 
-This approach is rooted in the idea that developers are in command of scripts. If they grant permission to execute a script, the platform assumes the script's actions align with what the user is allowed to perform.
+This approach is rooted in the idea that developers are in command of scripts. If they grant permission to execute a script, the legacy platform assumes the script's actions align with what the user is allowed to perform.
 
 ## **Exception handling**
 
 In case of an error, an exception will be raised. For instance, calling a method in the Javascript API with invalid parameters triggers an exception. Similarly, an exception will be thrown if there is an error executing an endpoint function.
 
-If you do not catch the exception, it will propagate until it's captured by the platform, where it will be logged. You can then view the error in the app monitor. Here, you'll see the point where the exception occurred, a snippet of your code, and a stack trace to help trace the sequence of calls made.
+If you do not catch the exception, it will propagate until it's captured by the legacy platform, where it will be logged. You can then view the error in the app monitor. Here, you'll see the point where the exception occurred, a snippet of your code, and a stack trace to help trace the sequence of calls made.
 
 There are instances where you might want to manage the exception to prevent script execution from halting. In such cases, you can employ standard Javascript tools to achieve this:
 

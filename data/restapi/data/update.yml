@@ -10,7 +10,7 @@ request:
     The body of this request should be a record in JSON format based on the entity structure.
 
     All fields you are sending have to be present in the entity definition and values have to match the format
-    required by the type (see [Types]({{site.baseurl}}/app-development-types-overview.html)). Also, there might
+    required by the type (see [Types](/dev-reference/field-types/overview/)). Also, there might
     be validation rules you have to take into account.
 
     You can specify only the fields you want to set. Fields that are not included won't be modified

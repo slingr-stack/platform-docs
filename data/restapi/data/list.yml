@@ -4,7 +4,7 @@ summary: Reads many records from one entity
 description: |
   Reads many records from one entity. You can specify filters and other options in the URL.
 
-  More information about queries can be found in [Query language]({{site.baseurl}}/app-development-query-language.html).
+  More information about queries can be found in [Query language](/dev-reference/queries/query-language/).
 request:
   description:
   headers:
@@ -16,7 +16,7 @@ request:
     - name: query parameters
       default:
       required: no
-      description: You can find information about other parameters in [Query language]({{site.baseurl}}/app-development-query-language.html).
+      description: You can find information about other parameters in [Query language](/dev-reference/queries/query-language/).
   body:
   bodyFields:
 response:
@@ -48,11 +48,11 @@ response:
     - path: total
       description: |
         The total number of records matched. If there are more than the records returned, you should use pagination
-        to fetch more records. See [Limit size]({{site.baseurl}}/app-development-query-language.html#limit-size) and
-        [Skip records]({{site.baseurl}}/app-development-query-language.html#skip-records).
+        to fetch more records. See [Limit size](/dev-reference/queries/query-language/#limit-size) and
+        [Skip records](/dev-reference/queries/query-language/#skip-records).
     - path: offset
       description: |
-        The offset to pass to get more records. Please see [Skip records]({{site.baseurl}}/app-development-query-language.html#skip-records).
+        The offset to pass to get more records. Please see [Skip records](/dev-reference/queries/query-language/#skip-records).
     - path: items
       description: |
         This is the list of records fetched. For more information about the format of records, please go [here](#app-data).

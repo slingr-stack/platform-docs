@@ -1,13 +1,13 @@
 ---
 title: "Main Concepts"
-description: "Summary: Brief explanation of how the platform works. Description of the different components in the Slingr platform."
+description: "Summary: Brief explanation of how the legacy platform works. Description of the different components in the Legacy Platform."
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2020-11-16T13:59:39+01:00
 draft: false
 images: []
 menu:
   docs:
-    parent: "slingr-platform"
+    parent: "slingr-legacy platform"
 toc: true
 weight: 1
 ---
@@ -18,7 +18,7 @@ weight: 1
 
 ### Developer Account and Portal
 
-To work with Slingr, you will need a developer account. You can create one [here](https://developer-portal.slingrs.io/signup.html). After creating an account, you can log in to the [Developer Portal](https://developer-portal.slingrs.io/login.html) to manage your apps and start building something great. Within the Developer Portal, developers can manage their apps, organizations, endpoints, and account billing settings.
+To work with Legacy Platform, you will need a developer account. You can create one [here](https://developer-portal.slingrs.io/signup.html). After creating an account, you can log in to the [Developer Portal](https://developer-portal.slingrs.io/login.html) to manage your apps and start building something great. Within the Developer Portal, developers can manage their apps, organizations, endpoints, and account billing settings.
 
 One developer account can have different roles in each app. There are three primary roles:
 
@@ -28,7 +28,7 @@ One developer account can have different roles in each app. There are three prim
 
 ### Environments and Components
 
-As shown in the diagram, each app in Slingr has environments. Currently, Slingr supports up to three environments: development, staging, and production. Each environment consists of the following components:
+As shown in the diagram, each app in Legacy Platform has environments. Currently, Legacy Platform supports up to three environments: development, staging, and production. Each environment consists of the following components:
 
 - **Runtime**: This component is responsible for taking the configurations done in the builder and generating the app.
 - **Monitor**: The monitor allows you to see what's going on in the app during execution. [See more information about the app monitor here]({{<ref "/dev-reference/overview/overview.md" >}}).
@@ -36,7 +36,7 @@ As shown in the diagram, each app in Slingr has environments. Currently, Slingr 
 
 ### Environment Isolation
 
-Environments in Slingr are fully isolated from each other to ensure stability and security:
+Environments in Legacy Platform are fully isolated from each other to ensure stability and security:
 
 - **Dedicated Memory and CPU**: Each environment has its own instance for the runtime, monitor, and builder, with memory and CPU allocated for them. This allows you to work in your development environments without worrying about the production environment.
 - **Isolated Endpoints**: Endpoints are independent execution processes with their memory and CPU allocation. If an endpoint experiences problems, your app will keep working. Additionally, each environment has its own endpoint instances, so issues in development won't propagate to production.

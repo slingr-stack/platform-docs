@@ -16,7 +16,7 @@ Here you can find the list of our officially-supported packages:
 
 - [HTTP](https://github.com/slingr-stack/http-package)
 - [OAuth](https://github.com/slingr-stack/oauth-package)
-- [Slingr](https://github.com/slingr-stack/slingr-package)
+- [Legacy Platform](https://github.com/slingr-stack/slingr-package)
 - [Utils](https://github.com/slingr-stack/utils-package)
 - [Cryptography](https://github.com/slingr-stack/cryptography-package)
 - [Mandrill](https://github.com/slingr-stack/mandrill-package)

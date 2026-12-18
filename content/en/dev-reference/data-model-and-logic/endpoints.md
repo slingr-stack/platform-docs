@@ -12,7 +12,7 @@ toc: true
 weight: 27
 ---
 
-Legacy services are components that operate alongside your app. They possess their own resources and their primary purpose is to enhance the platform's capabilities.
+Legacy services are components that operate alongside your app. They possess their own resources and their primary purpose is to enhance the legacy platform's capabilities.
 
 A prevalent use case is establishing connections between your app and other applications through the utilization of APIs for sending, receiving, and retrieving data. For instance, endpoints exist for services like Slack, Google Contacts, Google Calendar, and various other widely-used cloud platforms. This allows your app to seamlessly leverage the functionalities provided by these external services.
 
@@ -22,7 +22,7 @@ There are two categories of legacy services:
 
 - **`Global legacy services`**: These legacy services boast a universal configuration for the entire app, irrespective of the user. For instance, the SparkPost legacy service falls under this category as its operations aren't tied to any specific app user.
 - **`User legacy services`**: These legacy services feature both a global configuration and an individual configuration per user. This configuration is managed within the **`My integrations`** tab under **`My profile`** in the app runtime. This distinction becomes crucial when the external service necessitates awareness of the user initiating the calls. For instance, most Google legacy services require users to grant permissions so that all operations are executed on the user's behalf. Consider the Google Calendar legacy service configuration; each user must grant permission to access it. Two key considerations when employing user legacy services are:
-  - **`Valid Current User for Method Calls`**: When calling a method in the legacy service's API, the current user within the execution context must be connected to the legacy service. Failure to meet this requirement will result in an error. For instance, if a user creates a new record in a **`contacts`** entity, and the Slingr app user hasn't connected the Google Contacts endpoint, the attempt to create the contact in Google will fail.
+  - **`Valid Current User for Method Calls`**: When calling a method in the legacy service's API, the current user within the execution context must be connected to the legacy service. Failure to meet this requirement will result in an error. For instance, if a user creates a new record in a **`contacts`** entity, and the Legacy Platform app user hasn't connected the Google Contacts endpoint, the attempt to create the contact in Google will fail.
   - **`User-Based Event Generation`**: Events generated per user might lead to multiple events when you expect only one. For example, with a Google Contacts endpoint and a **`Contact updated`** event listener, creating a new contact in Google results in an event **p`er user`**, rather than a single event. This means that if 10 users in your app are connected to the Google Contacts endpoint, you will receive 10 events, assuming all 10 users have permission to view the new contact. This behavior acknowledges that each user may have varying levels of access in the external system based on settings or security rules. This way, users without access to specific content won't receive irrelevant events, sparing the need to replicate security rules within your app.
 
 ## **Legacy service configuration**
@@ -87,7 +87,7 @@ This property contains a **`JSON`** representation of the legacy-service-specifi
 
 ### _token
 
-This token is employed to validate messages exchanged between the legacy service and the platform.
+This token is employed to validate messages exchanged between the legacy service and the legacy platform.
 
 For example, if a legacy service is named **`fullcontact`**, the properties can be accessed like this:
 

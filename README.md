@@ -1,6 +1,6 @@
-# Slingr Documentation README
+# Legacy Platform Documentation README
 
-Welcome to the Slingr documentation repository! This README provides instructions on how to edit the documentation content and set up a local development environment with all the necessary components.
+Welcome to the Legacy Platform documentation repository! This README provides instructions on how to edit the documentation content and set up a local development environment with all the necessary components.
 
 But first, lets dive in the technology used to develop the documentation: [HUGO]({#hugo})
 
@@ -26,7 +26,7 @@ Hugo is an open-source static site generator designed to help developers build f
 
 - **Command-Line interface (CLI)**: Hugo is operated via the command line, offering fine-grained control over site generation and customization.
 
-- **Cross-platform**: It is cross-platform and runs on Linux, macOS, and Windows.
+- **Cross-legacy platform**: It is cross-legacy platform and runs on Linux, macOS, and Windows.
 
 Overall, Hugo is a powerful tool for creating websites, blogs, documentation, and more. Its speed, simplicity, and flexibility make it a favored choice among web developers and content creators who prioritize performance and ease of use in their projects.
 
@@ -44,7 +44,7 @@ The theme we selected for the project is called Doks and you can find it documen
 
 ### Content criteria
 
-1. **New content**: as the whole content of the documentation has been corrected with AI to improve wording we need to follow this criteria with new documentation generated. Ask ChatGPT to improve wording of the doc you generated through a prompt like this one:  **`Chat, Im working on the Slingr documentation project. In this conversation I will send you text from the page I'm modifying/created and I want you to review wording and spelling.`**
+1. **New content**: as the whole content of the documentation has been corrected with AI to improve wording we need to follow this criteria with new documentation generated. Ask ChatGPT to improve wording of the doc you generated through a prompt like this one:  **`Chat, Im working on the Legacy Platform documentation project. In this conversation I will send you text from the page I'm modifying/created and I want you to review wording and spelling.`**
 2. **Title styling**: Titles "Are Not Wrote Like This" we "Write titles like this"
 3. **H2/##**: H2 markdown titles are higlighted and written ## **Like this**
 4. **Highlights**: we prefer **`higlighted code snippets`** for some words we need to higlight.

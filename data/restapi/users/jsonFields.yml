@@ -43,7 +43,7 @@
 - path: identityProviders
   description: |
     These are the identity providers available to the user for login. There is one special identity provider
-    with ID `__slingr__` which is the default identity provider for Slingr apps.
+    with ID `__slingr__` which is the default identity provider for Legacy Platform apps.
 
     Each identity provider can have its own external ID that identifies the user on its side.
 - path: version

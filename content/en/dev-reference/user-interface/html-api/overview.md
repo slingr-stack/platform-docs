@@ -17,13 +17,13 @@ The HTML API allows users to dynamically render components within the applicatio
 
 ### Supported components
 
-The platform currently supports these components:
+The legacy platform currently supports these components:
 
-- **[Slingr action]({{<ref "/dev-reference/user-interface/html-api/slingr-action">}})**
-- **[Slingr file]({{<ref "/dev-reference/user-interface/html-api/slingr-file">}})**
-- **[Slingr icon]({{<ref "/dev-reference/user-interface/html-api/slingr-icon">}})**
-- **[Slingr label]({{<ref "/dev-reference/user-interface/html-api/slingr-label">}})**
-- **[Slingr link]({{<ref "/dev-reference/user-interface/html-api/slingr-link">}})**
-- **[Slingr tooltip]({{<ref "/dev-reference/user-interface/html-api/slingr-tooltip">}})**
-- **[Slingr interaction]({{<ref "/dev-reference/user-interface/html-api/slingr-interaction">}})**
+- **[Legacy Platform action]({{<ref "/dev-reference/user-interface/html-api/slingr-action">}})**
+- **[Legacy Platform file]({{<ref "/dev-reference/user-interface/html-api/slingr-file">}})**
+- **[Legacy Platform icon]({{<ref "/dev-reference/user-interface/html-api/slingr-icon">}})**
+- **[Legacy Platform label]({{<ref "/dev-reference/user-interface/html-api/slingr-label">}})**
+- **[Legacy Platform link]({{<ref "/dev-reference/user-interface/html-api/slingr-link">}})**
+- **[Legacy Platform tooltip]({{<ref "/dev-reference/user-interface/html-api/slingr-tooltip">}})**
+- **[Legacy Platform interaction]({{<ref "/dev-reference/user-interface/html-api/slingr-interaction">}})**
 

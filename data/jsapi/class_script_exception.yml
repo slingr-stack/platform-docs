@@ -1,7 +1,7 @@
 package: sys.exceptions.ScriptException
 page: app-development-js-api-exceptions.html
 description: |
-  When there is an error in the platform or known errors in the scripts (like validation scripts), objects of this
+  When there is an error in the legacy platform or known errors in the scripts (like validation scripts), objects of this
   type will be thrown, containing an error code and a message.
 methods:
 - name: code
@@ -20,7 +20,7 @@ methods:
   returnType: string
   returnDescription: The error code
   samples:
-  - title: logs the code of a platform exception
+  - title: logs the code of a legacy platform exception
     code: |
       try {
         var query = sys.data.createQuery('entityThatDoesNotExist');
@@ -35,7 +35,7 @@ methods:
   returnType: string
   returnDescription: The error message
   samples:
-  - title: logs the message of a platform exception
+  - title: logs the message of a legacy platform exception
     code: |
       try {
         var query = sys.data.createQuery('entityThatDoesNotExist');

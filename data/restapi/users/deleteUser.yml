@@ -51,7 +51,7 @@ response:
         {
           "id": "__slingr__",
           "name": "slingr",
-          "label": "Slingr"
+          "label": "Legacy Platform"
           "externalId": null
         }
       ],
@@ -97,7 +97,7 @@ samples:
             {
               "id": "__slingr__",
               "name": "slingr",
-              "label": "Slingr"
+              "label": "Legacy Platform"
               "externalId": null
             }
           ],

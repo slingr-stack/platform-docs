@@ -15,14 +15,14 @@ toc: true
 
 ### What is a Task Manager App?
 
-A task manager is an application designed to help individuals or teams organize, track, and manage tasks efficiently. It provides a centralized platform for creating, assigning, and monitoring tasks to streamline workflows and improve productivity. Users can set task deadlines, priorities, and statuses, enabling them to stay on top of their responsibilities and collaborate effectively with others.
+A task manager is an application designed to help individuals or teams organize, track, and manage tasks efficiently. It provides a centralized legacy platform for creating, assigning, and monitoring tasks to streamline workflows and improve productivity. Users can set task deadlines, priorities, and statuses, enabling them to stay on top of their responsibilities and collaborate effectively with others.
 
 ### Create the app from scratch
 
 Once you are logged into the developer portal, you should see the Home Page:
 
 - Click on the **``New App``** button in the **``Your Apps``** section.
-- Fill in the **``app label``** and **``name``**. Please note that the **``name``** must be unique on the platform.
+- Fill in the **``app label``** and **``name``**. Please note that the **``name``** must be unique on the legacy platform.
 - Select **``Personal``** as the plan for your app. This plan has a free 15-day trial period.
 - Choose the option to **``start from scratch``**.
 - Wait until the app is created. This process usually can take a few minutes to complete.

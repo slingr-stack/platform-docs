@@ -919,7 +919,7 @@ If the lock has already been acquired, this method will wait until it is release
 
 It's important to note that if you attempt to lock the same record within the same execution context, the lock will be granted immediately. This follows the concept of a reentrant lock.
 
-You should always release the lock using **`unlock()`**, and it's recommended to do so in a **`finally`** block to ensure it happens. However, in case you forget to release the lock, the platform will automatically release the locks at the end of the script execution if they were not released manually.
+You should always release the lock using **`unlock()`**, and it's recommended to do so in a **`finally`** block to ensure it happens. However, in case you forget to release the lock, the legacy platform will automatically release the locks at the end of the script execution if they were not released manually.
 
 **Important!**: The lock will be held for a maximum of 30 minutes, after which it will be automatically released.
 
@@ -971,7 +971,7 @@ If the lock has already been acquired, this method will wait until it is release
 
 It's important to note that if you attempt to lock the same record within the same execution context, the lock will be granted immediately. This follows the concept of a reentrant lock.
 
-You should always release the lock using **`unlock()`**, and it's recommended to do so in a **`finally`** block to ensure it happens. However, in case you forget to release the lock, the platform will automatically release the locks at the end of the script execution if they were not released manually.
+You should always release the lock using **`unlock()`**, and it's recommended to do so in a **`finally`** block to ensure it happens. However, in case you forget to release the lock, the legacy platform will automatically release the locks at the end of the script execution if they were not released manually.
 
 **Important!**: The lock will be held for a maximum of 30 minutes, after which it will be automatically released.
 
@@ -1042,7 +1042,7 @@ If the lock has already been acquired, this method will wait until it is release
 
 It's important to note that if you attempt to lock the same record within the same execution context, the lock will be granted immediately. This follows the concept of a reentrant lock.
 
-You should always release the lock using **`unlock()`**, and it's recommended to do so in a **`finally`** block to ensure it happens. However, in case you forget to release the lock, the platform will automatically release the locks at the end of the script execution if they were not released manually.
+You should always release the lock using **`unlock()`**, and it's recommended to do so in a **`finally`** block to ensure it happens. However, in case you forget to release the lock, the legacy platform will automatically release the locks at the end of the script execution if they were not released manually.
 
 **Important!**: The lock will be held for a maximum of 30 minutes, after which it will be automatically released.
 
@@ -1097,7 +1097,7 @@ If the lock has already been acquired, this method will wait until it is release
 
 It's important to note that if you attempt to lock the same record within the same execution context, the lock will be granted immediately. This follows the concept of a reentrant lock.
 
-You should always release the lock using **`unlock()`**, and it's recommended to do so in a **`finally`** block to ensure it happens. However, in case you forget to release the lock, the platform will automatically release the locks at the end of the script execution if they were not released manually.
+You should always release the lock using **`unlock()`**, and it's recommended to do so in a **`finally`** block to ensure it happens. However, in case you forget to release the lock, the legacy platform will automatically release the locks at the end of the script execution if they were not released manually.
 
 **Important!**: The lock will be held for a maximum of 30 minutes, after which it will be automatically released.
 
@@ -1762,7 +1762,7 @@ It's important to note that if you attempt to lock the same record within the sa
 
 If you provide the **`callback`** parameter, the lock will be automatically released once the callback finishes executing. Furthermore, after the callback execution, if any modifications were made to the record within the callback, the record object will be automatically refreshed.
 
-In cases where you don't specify the **`callback`** parameter, it is imperative to release the lock using the **`unlock()`** method. The best practice is to do this within a **`finally`** block to ensure it always occurs. Nevertheless, in the event that you forget to release the lock, the platform will automatically free the locks at the end of the script execution if they were not released before.
+In cases where you don't specify the **`callback`** parameter, it is imperative to release the lock using the **`unlock()`** method. The best practice is to do this within a **`finally`** block to ensure it always occurs. Nevertheless, in the event that you forget to release the lock, the legacy platform will automatically free the locks at the end of the script execution if they were not released before.
 
 ##### Parameters
 

@@ -41,7 +41,7 @@
 [[main]]
   name = "Platform reference"
   weight = 30
-  identifier = "platform"
+  identifier = "legacy platform"
   url = "/platform-ref/slingr-platform/platform-concepts/"
   parent = "documentation"
 

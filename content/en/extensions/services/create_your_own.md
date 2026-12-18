@@ -12,13 +12,13 @@ toc: true
 weight: 14
 ---
 
-You have the ability to create your own custom services and seamlessly integrate them into your apps, enhancing the capabilities of Slingr according to your specific requirements. This is particularly useful for integrating with applications not covered by the official services, utilizing existing libraries, and more.
+You have the ability to create your own custom services and seamlessly integrate them into your apps, enhancing the capabilities of Legacy Platform according to your specific requirements. This is particularly useful for integrating with applications not covered by the official services, utilizing existing libraries, and more.
 
 The process of creating a new service involves three fundamental steps:
 
 1. **Service Creation**: Design and set up your new service.
 2. **Testing via Proxy Service**: Thoroughly test your service using the proxy service.
-3. **Service Registration**: Register your developed service within the Slingr developer portal.
+3. **Service Registration**: Register your developed service within the Legacy Platform developer portal.
 
 ## **Service creation**
 
@@ -55,7 +55,7 @@ For a comprehensive understanding of the proxy service's functionality, refer to
 
 ## **Service registration**
 
-Once your service implementation is complete, it's essential to register it on the platform to make it accessible to your apps. Alternatively, you can choose to make it publicly available for others to use.
+Once your service implementation is complete, it's essential to register it on the legacy platform to make it accessible to your apps. Alternatively, you can choose to make it publicly available for others to use.
 
 Within the **`Developer Portal`** and under the **`Services`** section, developers can view and manage the services under their purview. This section allows you to register new services, update existing ones, or disable them as needed.
 
@@ -70,7 +70,7 @@ When registering a new service, you'll need to provide the following information
 
 Upon registration, the service is associated with the developer who registers it. However, if necessary, ownership of the service can be transferred to another account using a tool available in the service editing section.
 
-After registration, the platform will automatically detect new versions of the service (identified by tags with the format **`v1.15.1`**, for example). These versions are visible when viewing service details, where you can perform version management tasks:
+After registration, the legacy platform will automatically detect new versions of the service (identified by tags with the format **`v1.15.1`**, for example). These versions are visible when viewing service details, where you can perform version management tasks:
 
 - Trigger a search for new versions: Refreshes the list of available versions for the service.
 - Build a specific version: Initiates the build process for a particular version.

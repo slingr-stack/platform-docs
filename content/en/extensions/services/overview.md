@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-description: "Here, you will find information about integrating your apps with other applications and extending the platform's features."
+description: "Here, you will find information about integrating your apps with other applications and extending the legacy platform's features."
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2020-11-16T13:59:39+01:00
 draft: false
@@ -14,13 +14,13 @@ weight: 2
 
 ## **What are services?**
 
-Services are crucial components that extend the functionality of the Slingr platform.
+Services are crucial components that extend the functionality of the Legacy Platform.
 
 👉 A service is essentially a piece of software that operates alongside your app, providing additional features and capabilities.  For instance, you can implement an service that offers cryptographic algorithms, enabling your app to utilize them securely.
 
 ### Seamless app integration
 
-One of the primary use cases for services is seamless integration with other applications, especially cloud-based services. Slingr offers an official services registry, which houses various services designed to facilitate smooth integration with popular services such as http, proxy pdf, or ftp.
+One of the primary use cases for services is seamless integration with other applications, especially cloud-based services. Legacy Platform offers an official services registry, which houses various services designed to facilitate smooth integration with popular services such as http, proxy pdf, or ftp.
 
 ![services overview](/images/vendor/extensions/service-overview.png)
 
@@ -39,7 +39,7 @@ log(JSON.stringify(res));
 When a service is added to an app, its API will be accessible through functions defined in the scripts under the namespace **`svc.<serviceName>`**, as shown in the example above. To understand the API details, refer to the documentation for each specific service.
 
 <br>
-So, services extend the platform in two ways:
+So, services extend the legacy platform in two ways:
 
 - A new API under the namespace **`svc.<serviceName>`** that can be accessed through scripts.
 - Events that can be caught using service listeners.
@@ -73,6 +73,6 @@ deleted when changes are pushed. Ensure to manually delete references to the ser
 
 ## **Create your own services**
 
-Finally, it is possible to create your own services to extend the platform's capabilities and connect to other services not included in the official services. Learn more about that here. [Learn more about that
+Finally, it is possible to create your own services to extend the legacy platform's capabilities and connect to other services not included in the official services. Learn more about that here. [Learn more about that
 here]({{<ref "/extensions/services/create_your_own.md" >}}).
 

@@ -49,17 +49,17 @@ Enabling this option automatically adds an identity provider when a user attempt
 
 ---
 
-## **Slingr**
+## **Legacy Platform**
 
-The Slingr identity provider enables users with a custom form to register in your application.
+The Legacy Platform identity provider enables users with a custom form to register in your application.
 
-In the tree of the builder, on the SSO option, you can see the Slingr identity provider.
+In the tree of the builder, on the SSO option, you can see the Legacy Platform identity provider.
 
-![Slingr identity provider](/images/vendor/slingr-identity-provider/builder/slingr-identity-provider-on-list.png)
+![Legacy Platform identity provider](/images/vendor/slingr-identity-provider/builder/slingr-identity-provider-on-list.png)
 
 Inside, you have some fields like label, name, icon, and type. In the last place, you can see the flag to enable the Sign-Up. This flag allows you to configure a Create View,  then will be shown in the Sign-Up view in the runtime and the group that the new user will have.
 
-![Slingr identity provider configuration form](/images/vendor/slingr-identity-provider/builder/slingr-identity-provider-configuration-form.png)
+![Legacy Platform identity provider configuration form](/images/vendor/slingr-identity-provider/builder/slingr-identity-provider-configuration-form.png)
 
 ### Form view
 
@@ -73,7 +73,7 @@ Any new user created will be automatically assigned to this group as the Primary
 
 1. Create under the entity Users a Record View and assign it the type Create.
 2. In the view fields, delete the field Send Welcome Email.
-3. Go to Identity Provider Slingr and configure the created view.
+3. Go to Identity Provider Legacy Platform and configure the created view.
    * For example, if you want an email to be sent to activate the user and enter a password after activated,
      * Delete only the field Authorization -> Generate Password.
      * In the before show event, you configure:
@@ -95,7 +95,7 @@ Any new user created will be automatically assigned to this group as the Primary
           record.field('sendWelcomeEmail').val(false);
           record.field('authentication.generatePassword').val(true);
     ```
-4. After configuring app settings in Slingr and applying the changes,
+4. After configuring app settings in Legacy Platform and applying the changes,
 a "Sign Up" button will automatically appear on the login page of the app.
 
 ![Sign Up access](/images/vendor/event-planner/sign-up/login-signup.png)
@@ -120,7 +120,7 @@ to "Allow people to log in with their Facebook account."
 1. Go to the [Facebook Developers](https://developers.facebook.com/).
 2. Create an App.
 3. Go to Use Cases and click on Customize.
-4. You have to Add the field email so that data is sent to Slingr App.
+4. You have to Add the field email so that data is sent to Legacy Platform App.
 5. In the same page make click on "Go to settings."
 6. Enable the option: "Login with the JavaScript SDK."
 7. Add your "OAuth redirect URI" on the field "Allowed Domains for the JavaScript SDK" (have this format: **`https://<appName>.slingrs.io/<environment>/runtime/api/sso/<providerName>/consumer`** and **`https://<appName>.slingrs.io/<environment>/runtime/api/sso/<providerName>/consumer/authCallback`**)
@@ -133,7 +133,7 @@ to "Allow people to log in with their Facebook account."
 ### App ID
 
 When you create an App, a unique and permanent ID is automatically generated.
-This value serves as the Client ID that you need to configure in the Slingr app.
+This value serves as the Client ID that you need to configure in the Legacy Platform app.
 
 ### OAuth redirect URI
 
@@ -145,7 +145,7 @@ The OAuth redirect URI is the URI you need to configure in your Facebook App. Th
 If it is allowed to create users when signing in through this identity provider,
 any new user created will be automatically assigned to this group.
 
-After configuring app settings in Slingr and applying the changes,
+After configuring app settings in Legacy Platform and applying the changes,
 a "Sign In" button will automatically appear on the login page of the app.
 
 ### Redirect to a URL after login
@@ -176,7 +176,7 @@ To generate a service account in Google, follow these steps:
 
 ### Client ID
 
-When you create a service account, a unique and permanent ID is automatically generated. A service account name is provided in the email address format: SA_NAME@PROJECT_ID.iam.gserviceaccount.com. This value serves as the Client ID that you need to configure in the Slingr app.
+When you create a service account, a unique and permanent ID is automatically generated. A service account name is provided in the email address format: SA_NAME@PROJECT_ID.iam.gserviceaccount.com. This value serves as the Client ID that you need to configure in the Legacy Platform app.
 
 ### OAuth redirect URI
 
@@ -186,7 +186,7 @@ The OAuth redirect URI is the URI you need to configure in your Google Cloud con
 
 If it is allowed to create users when signing in through this identity provider, any new user created will be automatically assigned to this group.
 
-After configuring app settings in Slingr and applying the changes, a "Sign In" button will automatically appear on the login page of the app.
+After configuring app settings in Legacy Platform and applying the changes, a "Sign In" button will automatically appear on the login page of the app.
 
 When a user clicks the button, a popup will open, allowing the user to select their Google account to use for signing in.
 
@@ -214,7 +214,7 @@ To create a new Microsoft Entra app, follow these steps:
     - **Accounts in any organizational directory and personal Microsoft accounts**
 4. Click on `Register`
 5. Once created, in the app overview, go to **Authentication**.
-6. Add a platform configuration by clicking on `Add a platform`.
+6. Add a legacy platform configuration by clicking on `Add a legacy platform`.
 7. Select **Single-page application**, then configure the OAuth2 redirect URI in the required input and check the following options:
     - **Access tokens (used for implicit flows)**
     - **ID tokens (used for implicit and hybrid flows)**
@@ -232,7 +232,7 @@ The OAuth redirect URI is the URI you need to configure in your Microsoft app, i
 
 If it is allowed to create users when signing in through this identity provider, any new user created will be automatically assigned to this group.
 
-After configuring app settings in Slingr and applying the changes, a "Sign In" button will automatically appear on the login page of the app.
+After configuring app settings in Legacy Platform and applying the changes, a "Sign In" button will automatically appear on the login page of the app.
 
 When a user clicks the button, a popup will open, allowing the user to select their Google account to use for signing in.
 
@@ -256,7 +256,7 @@ This setting defines which Slack users can sign in. Enabling it allows any user 
 
 ### Use default slack application
 
-If you opt not to create a Slack application, the default one provided by Slingr can be used. However, creating a custom Slack application enables branding and personalized app names for users signing in with Slack.
+If you opt not to create a Slack application, the default one provided by Legacy Platform can be used. However, creating a custom Slack application enables branding and personalized app names for users signing in with Slack.
 
 To use a custom Slack application, provide the following settings:
 
@@ -264,7 +264,7 @@ To use a custom Slack application, provide the following settings:
 - **`Client Secret`**: Secret of the custom Slack application.
 - **`Redirect URI`**: URI configured in your custom Slack application.
 
-For details on creating a Slack application, consult the documentation at [Getting started with Slack apps](https://api.slack.com/slack-apps) and [Sign in with Slack](https://api.slack.com/docs/sign-in-with-slack). The sign-in button is pre-implemented in Slingr!
+For details on creating a Slack application, consult the documentation at [Getting started with Slack apps](https://api.slack.com/slack-apps) and [Sign in with Slack](https://api.slack.com/docs/sign-in-with-slack). The sign-in button is pre-implemented in Legacy Platform!
 
 ### Default group
 
@@ -276,23 +276,23 @@ When new users are created via this identity provider, they will be assigned to 
 
 ## **Veritone**
 
-The Veritone identity provider enables Veritone aiWARE platform users to sign in to a Slingr app.
+The Veritone identity provider enables Veritone aiWARE legacy platform users to sign in to a Legacy Platform app.
 
-### Configure application in veritone aiWARE platform
+### Configure application in veritone aiWARE legacy platform
 
-To register the Slingr app on the Veritone side, configure the following settings:
+To register the Legacy Platform app on the Veritone side, configure the following settings:
 
-- **`Application Label`**: Label for the Slingr app.
-- **`URL`**: URL of the Slingr app. Standard format: **`https://<appName>.slingrs.io`**.
-- **`OAuth2 Redirect URL`**: URL in Slingr where the access code will be received. Format: **`https://<appName>.slingrs.io/<environment>/runtime/api/sso/<providerName>/consumer`**.
+- **`Application Label`**: Label for the Legacy Platform app.
+- **`URL`**: URL of the Legacy Platform app. Standard format: **`https://<appName>.slingrs.io`**.
+- **`OAuth2 Redirect URL`**: URL in Legacy Platform where the access code will be received. Format: **`https://<appName>.slingrs.io/<environment>/runtime/api/sso/<providerName>/consumer`**.
 
 Optional settings such as **`Application Description`** and **`Icon`** can also be specified.
 
 Refer to the [Veritone aiWARE docs](https://docs.veritone.com/) for guidance on creating a Veritone aiWARE application.
 
-### Configure identity provider in Slingr app
+### Configure identity provider in Legacy Platform app
 
-After registering the app with Veritone, you'll receive an **`ID`** and **`OAuth2 Client Secret`**. Using these, create an identity provider record in the Slingr app with the following settings:
+After registering the app with Veritone, you'll receive an **`ID`** and **`OAuth2 Client Secret`**. Using these, create an identity provider record in the Legacy Platform app with the following settings:
 
 - **`API URL`**: API URL for authentication. Production URL: **`https://api.veritone.com`**.
 - **`Client ID`**: Client ID of the Veritone application for single sign-on.
@@ -301,9 +301,9 @@ After registering the app with Veritone, you'll receive an **`ID`** and **`OAuth
 
 ### Users management
 
-Creating or updating users when signing in through this identity provider is permitted. Synchronized user attributes between Slingr and Veritone include **`id`**, **`first name`**, **`last name`**, **`email`**, and **`roles`**.
+Creating or updating users when signing in through this identity provider is permitted. Synchronized user attributes between Legacy Platform and Veritone include **`id`**, **`first name`**, **`last name`**, **`email`**, and **`roles`**.
 
-Once Slingr app settings are configured, a sign-in button will automatically appear on the app's login page.
+Once Legacy Platform app settings are configured, a sign-in button will automatically appear on the app's login page.
 
 <br>
 
@@ -313,7 +313,7 @@ Once Slingr app settings are configured, a sign-in button will automatically app
 
 SAML is an open-standard data format for exchanging authentication and authorization data between parties (see [Security Assertion Markup Language](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language)).
 
-SAML is commonly used in corporate environments, allowing users to access your Slingr app without needing to log in again, thanks to centralized user management.
+SAML is commonly used in corporate environments, allowing users to access your Legacy Platform app without needing to log in again, thanks to centralized user management.
 
 ### Login URL
 
@@ -491,7 +491,7 @@ If you decide to provide a custom mapping, here is the context of the script:
 
 OAuth is an open-standard authorization protocol that allows secure third-party access to a user's resources without sharing their credentials (see [OAuth 2.0](https://auth0.com/intro-to-iam/what-is-oauth-2)).
 
-OAuth is widely used in web and mobile applications, enabling users to grant your Slingr app access to their data on other platforms, such as social media or cloud services, without the need to provide their usernames and passwords directly. This enhances security and user experience by leveraging existing accounts for seamless authentication
+OAuth is widely used in web and mobile applications, enabling users to grant your Legacy Platform app access to their data on other platforms, such as social media or cloud services, without the need to provide their usernames and passwords directly. This enhances security and user experience by leveraging existing accounts for seamless authentication
 
 ### OAuth redirect URI
 

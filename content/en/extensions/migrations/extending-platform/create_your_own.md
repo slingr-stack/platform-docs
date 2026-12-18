@@ -7,18 +7,18 @@ draft: false
 images: []
 menu:
   docs:
-    parent: "extending-platform"
+    parent: "extending-legacy platform"
 toc: true
 weight: 14
 ---
 
-You have the ability to create your own custom endpoints and seamlessly integrate them into your apps, enhancing the capabilities of Slingr according to your specific requirements. This is particularly useful for integrating with applications not covered by the official endpoints, utilizing existing libraries, and more.
+You have the ability to create your own custom endpoints and seamlessly integrate them into your apps, enhancing the capabilities of Legacy Platform according to your specific requirements. This is particularly useful for integrating with applications not covered by the official endpoints, utilizing existing libraries, and more.
 
 The process of creating a new endpoint involves three fundamental steps:
 
 1. **Endpoint Creation**: Design and set up your new endpoint.
 2. **Testing via Proxy Endpoint**: Thoroughly test your endpoint using the proxy endpoint.
-3. **Endpoint Registration**: Register your developed endpoint within the Slingr developer portal.
+3. **Endpoint Registration**: Register your developed endpoint within the Legacy Platform developer portal.
 
 ## **Endpoint creation**
 
@@ -55,7 +55,7 @@ For a comprehensive understanding of the proxy endpoint's functionality, refer t
 
 ## **Endpoint registration**
 
-Once your endpoint implementation is complete, it's essential to register it on the platform to make it accessible to your apps. Alternatively, you can choose to make it publicly available for others to use.
+Once your endpoint implementation is complete, it's essential to register it on the legacy platform to make it accessible to your apps. Alternatively, you can choose to make it publicly available for others to use.
 
 Within the **`Developer Portal`** and under the **`Endpoints`** section, developers can view and manage the endpoints under their purview. This section allows you to register new endpoints, update existing ones, or disable them as needed.
 
@@ -70,7 +70,7 @@ When registering a new endpoint, you'll need to provide the following informatio
 
 Upon registration, the endpoint is associated with the developer who registers it. However, if necessary, ownership of the endpoint can be transferred to another account using a tool available in the endpoint editing section.
 
-After registration, the platform will automatically detect new versions of the endpoint (identified by tags with the format **`v1.15.1`**, for example). These versions are visible when viewing endpoint details, where you can perform version management tasks:
+After registration, the legacy platform will automatically detect new versions of the endpoint (identified by tags with the format **`v1.15.1`**, for example). These versions are visible when viewing endpoint details, where you can perform version management tasks:
 
 - Trigger a search for new versions: Refreshes the list of available versions for the endpoint.
 - Build a specific version: Initiates the build process for a particular version.

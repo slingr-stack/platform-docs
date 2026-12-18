@@ -19,7 +19,7 @@ request:
       description: |
         Allows to filter by a span of time. For example you can send `3h 30m` and it will query logs in
         the last 3 hours and a half. The format is the same you can use for
-        [Time duration]({{site.baseurl}}/app-development-type-time-duration.html#overview) fields, with the
+        [Time duration](/dev-reference/field-types/date_and_time/time-duration/#overview) fields, with the
         only difference that you can also pass `today` or `yesterday`.
 
         If this parameter is specified, parameters `start` and `end` will be discarded.

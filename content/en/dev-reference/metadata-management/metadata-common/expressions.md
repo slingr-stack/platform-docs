@@ -12,9 +12,9 @@ toc: true
 weight: 9
 ---
 
-## **Expressions in Slingr**
+## **Expressions in Legacy Platform**
 
-Expressions in Slingr consist of sets of conditions that can be grouped using **`AND`** and **`OR`** operators. These expressions can be evaluated against a record, resulting in a **`true`** value if the record matches the expression, and **`false`** if it doesn't.
+Expressions in Legacy Platform consist of sets of conditions that can be grouped using **`AND`** and **`OR`** operators. These expressions can be evaluated against a record, resulting in a **`true`** value if the record matches the expression, and **`false`** if it doesn't.
 
 Moreover, these expressions can be easily translated into database queries, making them particularly useful when you need to retrieve all records that match a specific expression.
 

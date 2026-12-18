@@ -108,7 +108,7 @@ Enabling this option enables sorting of records through drag-and-drop within the
 The following settings must be configured when this option is enabled:
 
 - **`Rank Field`**: The rank field utilized for sorting records in the list.
-- **`Rank Type`**: Specifies how ranking will be performed. **`Auto`** defers the decision to the platform, permitting records to be moved to any position. Select **`Manual`** to have more control and use a script to define ranking rules. This is beneficial for imposing restrictions or special rules. For example, if issues have dependencies, tasks with dependencies on other tasks cannot be above those dependent tasks. If **`Manual`** is selected, a script must be provided for context:
+- **`Rank Type`**: Specifies how ranking will be performed. **`Auto`** defers the decision to the legacy platform, permitting records to be moved to any position. Select **`Manual`** to have more control and use a script to define ranking rules. This is beneficial for imposing restrictions or special rules. For example, if issues have dependencies, tasks with dependencies on other tasks cannot be above those dependent tasks. If **`Manual`** is selected, a script must be provided for context:
 
   ##### Parameters
 
@@ -250,10 +250,10 @@ This setting allows you to select the view for the create CRUD action. Available
 
 ```
     window.addEventListener('message', function (event) {
-    //We wait for a message from the platform to let us know the Create Button has been pressed
+    //We wait for a message from the legacy platform to let us know the Create Button has been pressed
         if (event.data.eventType) {
           if (event.data.eventType === 'add') {
-    //This is a method we should implement to save the new data and then comunicate it back to the platform
+    //This is a method we should implement to save the new data and then comunicate it back to the legacy platform
              self.createRecord();
           }
     // Logs the context. This happened once the custom view is fully rendered
@@ -266,14 +266,14 @@ This setting allows you to select the view for the create CRUD action. Available
 ```
 <br>
 
-Once you're listening for the **`add`** event, you can proceed to implement specific functionalities. Custom views offer a utility method for creating new records and subsequently notifying the platform. Additional details on this can be found in the **`Custom View`** section.
+Once you're listening for the **`add`** event, you can proceed to implement specific functionalities. Custom views offer a utility method for creating new records and subsequently notifying the legacy platform. Additional details on this can be found in the **`Custom View`** section.
 
 **Sample of an implementation of a createRecord() method**
 
 ```
      self.createRecord = function () {
         console.log('creating new record from REST API');
-     //Custom view method to create a record and inform back to the platform
+     //Custom view method to create a record and inform back to the legacy platform
         sys.ui.createRecord(entity.name, newRecord, function (recordCreated) {
             console.log("ON SUCCESS RECORD: " + JSON.stringify(recordCreated));
         }, function (error) {
@@ -341,10 +341,10 @@ This setting allows you to choose the view for the update CRUD action. Available
 
 ```
     window.addEventListener('message', function (event) {
-    //We wait for a message from the platform to let us know the Save Button has been pressed
+    //We wait for a message from the legacy platform to let us know the Save Button has been pressed
         if (event.data.eventType) {
           if (event.data.eventType === 'edit') {
-    //This is a method we should implement to save the new data and then comunicate it back to the platform
+    //This is a method we should implement to save the new data and then comunicate it back to the legacy platform
              self.updateRecord();
           }
     // Logs the context. This happened once the custom view is fully rendered
@@ -358,14 +358,14 @@ This setting allows you to choose the view for the update CRUD action. Available
 ```
 <br>
 
-Once you're listening for the **`edit`** event, you can proceed to implement specific functionalities. Custom views offer a utility method for updating records and subsequently notifying the platform. Additional details on this can be found in the **`Custom View`** section.
+Once you're listening for the **`edit`** event, you can proceed to implement specific functionalities. Custom views offer a utility method for updating records and subsequently notifying the legacy platform. Additional details on this can be found in the **`Custom View`** section.
 
 **Sample of an implementation of a updateRecord() method**
 
 ```
      self.createRecord = function () {
         console.log('creating new record from REST API');
-     //Custom view method to create a record and inform back to the platform
+     //Custom view method to create a record and inform back to the legacy platform
         sys.ui.createRecord(entity.name, newRecord, function (recordCreated) {
             console.log("ON SUCCESS RECORD: " + JSON.stringify(recordCreated));
         }, function (error) {

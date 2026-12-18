@@ -476,7 +476,7 @@ Usually, this file can be placed at the root of the repository with the name `co
 }
 ```
 
-Keep in mind this script is executed in the backend and it has access to any feature of Slingr apps. For example, you could do something like this, where we call `sys.app.getUrl()`:
+Keep in mind this script is executed in the backend and it has access to any feature of Legacy Platform apps. For example, you could do something like this, where we call `sys.app.getUrl()`:
 
 ```javascript
 let configurationBuilder = function (config) {
@@ -1126,7 +1126,7 @@ async function processVideoFrame(resolve) {
 }
 ```
 
-You can see in this example how the function `openScanner` is defined under the `service` object. From the backend of the Slingr app, you could call this function like this:
+You can see in this example how the function `openScanner` is defined under the `service` object. From the backend of the Legacy Platform app, you could call this function like this:
 
 ```js
   sys.ui.sendMessage({

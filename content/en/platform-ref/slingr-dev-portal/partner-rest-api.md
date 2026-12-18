@@ -1,6 +1,6 @@
 ---
 title: "Partner REST API"
-description: "General documentation for the partner REST API to create and manage accounts in the platform."
+description: "General documentation for the partner REST API to create and manage accounts in the legacy platform."
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2020-11-16T13:59:39+01:00
 draft: false
@@ -12,7 +12,7 @@ toc: true
 weight: 5
 ---
 
-This API is for partners that need to create accounts or apps on the Slingr platform on behalf of other
+This API is for partners that need to create accounts or apps on the Legacy Platform on behalf of other
 people.
 
 You can access the API at the following endpoint:
@@ -82,7 +82,7 @@ In order to call methods in this API you will need a partner token. You need to 
 ```js
 POST /accounts
 ```
-Creates a new account in the platform. This account will be associated to the partner that created it.
+Creates a new account in the legacy platform. This account will be associated to the partner that created it.
 
 ### Request
 

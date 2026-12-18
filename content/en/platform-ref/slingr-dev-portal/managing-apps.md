@@ -1,6 +1,6 @@
 ---
 title: "Managing apps"
-description: "Explains how to create and manage apps in Slingr."
+description: "Explains how to create and manage apps in Legacy Platform."
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2025-10-03T11:57:00+01:00
 draft: false
@@ -11,13 +11,13 @@ menu:
 toc: true
 weight: 3
 ---
-Apps can be managed in the [Slingr Developer Portal](https://developer-portal.slingr.io).
+Apps can be managed in the [Legacy Platform Developer Portal](https://developer-portal.slingr.io).
 From there, you will be able to manage apps, endpoints, organizations, handle developer permissions,
 set up billing, and view invoices, etc.
 
 ## **App Creation**
 
-👉 To create a new app, simply click the **`Create app from scratch`** button located in the **`Home`** section of Slingr.
+👉 To create a new app, simply click the **`Create app from scratch`** button located in the **`Home`** section of Legacy Platform.
 
 ![Create new app from Home](/images/vendor/platform-ref/managing-apps/home_create_new_app.png)
 
@@ -39,10 +39,10 @@ Then, you will be asked to complete the following fields:
 
 - **`App owner`**: You can choose to be the owner of the app or select an organization that you belong to.
 - **`Plan`**: This is the plan your app will run on. You can choose between three different plans depending on your needs:
-  - **`Slingr Personal Plan`**: This plan has a free 15-day trial period and is useful to understand the platform and learn how to use it, however, it is not suited for complex or production apps.
-  - **`Slingr Professional Plan`**: This is an isolated environment with a fixed price that allows developers to have personal apps for a reasonable price. It has some limitations.
-  - **`Slingr Business Plan`**: Here you can start to have an isolated production environment with a fixed price, it gives greater possibilities than the previous plans.
-  - **`Slingr Enterprise Plan`**: This is a usage-based plan meant for applications in production environments that need dedicated resources and outstanding performance. There are no limitations with the **Slingr Enterprise Plan**.
+  - **`Legacy Platform Personal Plan`**: This plan has a free 15-day trial period and is useful to understand the legacy platform and learn how to use it, however, it is not suited for complex or production apps.
+  - **`Legacy Platform Professional Plan`**: This is an isolated environment with a fixed price that allows developers to have personal apps for a reasonable price. It has some limitations.
+  - **`Legacy Platform Business Plan`**: Here you can start to have an isolated production environment with a fixed price, it gives greater possibilities than the previous plans.
+  - **`Legacy Platform Enterprise Plan`**: This is a usage-based plan meant for applications in production environments that need dedicated resources and outstanding performance. There are no limitations with the **Legacy Platform Enterprise Plan**.
 
   You can see the full comparison in [Pricing and Billing](https://www.slingr.io/platform/pricing).
 
@@ -51,7 +51,7 @@ Then, you will be asked to complete the following fields:
   ![Choose template](/images/vendor/platform-ref/managing-apps/create_app_templates.png)
 
   When you select a template, you might decide to make it linked by setting the flag **`Linked`**, which
-  is only available if you select **`Slingr Enterprise Plan`** as the plan.
+  is only available if you select **`Legacy Platform Enterprise Plan`** as the plan.
 - If this flag is set, the new app will be
   linked to the template. This means that the new app will only have a production environment, and when changes are synced in the template app, those changes will be applied to this new app as well.
   If you don't set this flag, only a development environment will be created using the app template. However, it will be completely independent of the original app, which means new changes in the template won't affect the new app, and vice versa.
@@ -105,18 +105,18 @@ you need them.
 ![App environment details](/images/vendor/platform-ref/managing-apps/app_environment_details_1.png)
 
 - **`Status`**: This card shows the current runtime health and lifecycle of the environment. It now displays:
-  - Deployment status (as it does today). If the value is different than **`Deployed`**, it could be that some maintenance work is going on (for example, the platform is being upgraded) or there is a problem and you should contact support.
+  - Deployment status (as it does today). If the value is different than **`Deployed`**, it could be that some maintenance work is going on (for example, the legacy platform is being upgraded) or there is a problem and you should contact support.
   - Sleep status: one of **`awake`**, **`putting to sleep`**, **`sleeping`**, or **`waking up`**.
   - Auto-sleep policy enabled: **`True`**/**`False`**.
 
 - **`Version`**: This is the current version your app is running on. We periodically release new updates
-  to the platform, and we automatically update apps when that's possible. You can set the upgrade strategy for your apps.
+  to the legacy platform, and we automatically update apps when that's possible. You can set the upgrade strategy for your apps.
   See [Upgrade Strategy](#upgrade-strategy) for more information.
 
 - **`Instances`**: This is the number of runtime instances for this environment. The more instances you
   have, the more requests and work your environment can handle, so this is a good way to scale your
   app. Keep in mind that more instances also mean more usage, so be sure you understand how [Pricing
-  and Billing]({{site.baseurl}}/platform-pricing-and-billing.html) work in your plan.
+  and Billing](/platform-ref/slingr-dev-portal/pricing-and-billing/) work in your plan.
   It could be that not all instances are available at all times, for example, when you just added them,
   or there is some maintenance work. In that case, it will be shown how many instances are deployed
   and running out of the desired number of instances.
@@ -133,7 +133,7 @@ you need them.
 - **`Database`**: Just adding more instances might not work to scale your app as there is a point where
   the database will be the bottleneck. When you reach that point (usually we try to size the database
   based on data size, so you know when to switch), you should update the database of the app environment
-  from here. Please take a look at [Pricing and Billing]({{site.baseurl}}/platform-pricing-and-billing.html)
+  from here. Please take a look at [Pricing and Billing](/platform-ref/slingr-dev-portal/pricing-and-billing/)
   to understand how this will impact your invoice.
 
 - **`Custom domain`**: By default, your app will be available at **`<appname>.slingrs.io`**; however,
@@ -367,9 +367,9 @@ Cloning your apps is useful when you want to test some changes in your app witho
 
 ![Upgrade Strategy](/images/vendor/platform-ref/managing-apps/upgrade_strategy.png)
 
-You can change the upgrade strategy of your app by selecting `Stable` or `Latest`. By default every app will be created with a `Stable` upgrade strategy. This means that your app will be running the stable version of the platform.
+You can change the upgrade strategy of your app by selecting `Stable` or `Latest`. By default every app will be created with a `Stable` upgrade strategy. This means that your app will be running the stable version of the legacy platform.
 If you want the latest features available you can change by selecting the `Latest` upgrade strategy. Note that this change will be applied instantly and can take a few moments for your environments to redeploy with the new version.
-If you are downgrading from a `Latest` to a `Stable` version, the setting will be saved but not applied until a new release of the platform.
+If you are downgrading from a `Latest` to a `Stable` version, the setting will be saved but not applied until a new release of the legacy platform.
 
 {{< notes type="note" >}}
 Only the app owner can perform this action.

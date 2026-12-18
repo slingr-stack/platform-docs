@@ -75,7 +75,7 @@ This is what we call the **``Flow Designer``**, and the boxes on the left are re
 
 Now, the only thing left is to create another event to transition an event from "Active" to "Done." 
 
-We can follow the same process we just learned, but this time, we will utilize the JavaScript API offered by Slingr. You can learn more about it [here]({{<ref "/dev-reference/scripting/overview.md" >}}).
+We can follow the same process we just learned, but this time, we will utilize the JavaScript API offered by Legacy Platform. You can learn more about it [here]({{<ref "/dev-reference/scripting/overview.md" >}}).
 
 Let's do it:
 

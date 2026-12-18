@@ -19,7 +19,7 @@ Flex views enable you to display the content of a record or action with a custom
 
 ### Supported view types
 
-Among the views that can be configured as flex, the platform currently supports two types:
+Among the views that can be configured as flex, the legacy platform currently supports two types:
 
 - **[Flex action views]({{<ref "/dev-reference/user-interface/flex-views/flex-action-views">}})**
 - **[Flex record views]({{<ref "/dev-reference/user-interface/flex-views/flex-record-views">}})**

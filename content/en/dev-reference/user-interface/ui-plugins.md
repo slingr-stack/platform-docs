@@ -13,7 +13,7 @@ weight: 53
 
 ---
 
-Plugins are components that operate on the client side and enable the expansion of the platform's UI features.
+Plugins are components that operate on the client side and enable the expansion of the legacy platform's UI features.
 
 A common scenario for plugins is facilitating interaction with external applications on the client side. For instance, a Twilio UI plugin could display incoming calls and provide users the ability to answer them.
 

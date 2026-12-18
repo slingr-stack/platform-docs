@@ -17,7 +17,7 @@ You have the capability to create your packages and import them into your apps. 
 The process of creating a new package involves three fundamental steps:
 
 1. **Package development**: design and set up your new package in a Git repository.
-2. **Package registration**: register your developed package within the Slingr developer portal.
+2. **Package registration**: register your developed package within the Legacy Platform developer portal.
 3. **Package installation**: install the package in your app and test it.
 
 ## Package development
@@ -29,7 +29,7 @@ Check out this [document]({{<ref "/extensions/packages/package-development.md">}
 
 ## Package registration
 
-Once the package has been developed, it is necessary to register it on the platform to make it available for your apps or, and if you want, make it public for others to use.
+Once the package has been developed, it is necessary to register it on the legacy platform to make it available for your apps or, and if you want, make it public for others to use.
 
 In the developer portal under the `Packages` section, developers can manage packages, enabling them to register new packages, update existing ones, or disable them.
 
