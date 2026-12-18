@@ -1,5 +1,5 @@
 ---
-title: "Slingr icon"
+title: "Legacy Platform icon"
 description: "Detailed explanation of the slingr icon component and it's settings."
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2020-11-16T13:59:39+01:00

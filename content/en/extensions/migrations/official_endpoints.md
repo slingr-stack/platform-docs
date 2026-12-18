@@ -7,7 +7,7 @@ draft: false
 images: []
 menu:
   docs:
-    parent: "extending-platform"
+    parent: "extending-legacy platform"
 toc: true
 weight: 10
 ---
@@ -38,8 +38,8 @@ Here you can find the list of our officially-supported legacy services:
 - [ShipEngine](https://github.com/slingr-stack/shipengine-endpoint)
 - [Slack](https://github.com/slingr-stack/slack-endpoint)
 - [Slack - Team per user](https://github.com/slingr-stack/slack-user-endpoint)
-- [Slingr App](https://github.com/slingr-stack/slingr-endpoint)
-- [Slingr Webhook](https://github.com/slingr-stack/slingr-webhook-endpoint)
+- [Legacy Platform App](https://github.com/slingr-stack/slingr-endpoint)
+- [Legacy Platform Webhook](https://github.com/slingr-stack/slingr-webhook-endpoint)
 - [SQL](https://github.com/slingr-stack/sql-endpoint)
 - [Squarespace](https://github.com/slingr-stack/squarespace-endpoint)
 - [Stripe](https://github.com/slingr-stack/stripe-endpoint)

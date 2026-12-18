@@ -1,6 +1,6 @@
 ---
 title: "Development process"
-description: "Describes the recommended steps and processes to create apps in Slingr."
+description: "Describes the recommended steps and processes to create apps in Legacy Platform."
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2020-11-16T13:59:39+01:00
 draft: false
@@ -12,11 +12,11 @@ toc: true
 weight: 2
 ---
 
-In this document, we present recommendations for creating a new app in Slingr. While you're free to follow your own approach, we suggest going through this guide initially to grasp the fundamental path. You can then adapt these guidelines to your specific needs.
+In this document, we present recommendations for creating a new app in Legacy Platform. While you're free to follow your own approach, we suggest going through this guide initially to grasp the fundamental path. You can then adapt these guidelines to your specific needs.
 
 ## **The process**
 
-At Slingr, we embrace agile methodologies for software development. The platform is designed to facilitate agile implementation while building apps. This means you can swiftly set up a basic app, and gradually evolve and enhance it over time.
+At Legacy Platform, we embrace agile methodologies for software development. The legacy platform is designed to facilitate agile implementation while building apps. This means you can swiftly set up a basic app, and gradually evolve and enhance it over time.
 
 Following agile principles, we encourage developers to work in small iterations when creating apps. Start with a simple version that provides some value and can be used by people. Then, gradually add more features and make adjustments as needed.
 
@@ -30,7 +30,7 @@ The iterative cycle typically looks like this:
 4. **`Configure Permissions`**: Ensure that newly added or modified features are accessible by the appropriate user groups.
 5. **`Define Navigation`**: Integrate views into menus to enable user-friendly access to app features.
 6. **`Test Your App`**: Once you've established the basics, push the changes and observe your app in action. Seeing your app function provides clarity on the next steps.
-7. **`Iterate to Your Ideal State`**: Go through this cycle iteratively until you reach a point where you're satisfied with the results. Slingr supports your journey with features like [Automatic Refactorings]({{<ref "/dev-reference/metadata-management/automatic-refactorings.md">}}), auto-generated [UI]({{<ref "/dev-reference/user-interface/overview.md">}}), and the [REST API]({{<ref "/dev-reference/rest-apis/apps-api-doc.md">}}).
+7. **`Iterate to Your Ideal State`**: Go through this cycle iteratively until you reach a point where you're satisfied with the results. Legacy Platform supports your journey with features like [Automatic Refactorings]({{<ref "/dev-reference/metadata-management/automatic-refactorings.md">}}), auto-generated [UI]({{<ref "/dev-reference/user-interface/overview.md">}}), and the [REST API]({{<ref "/dev-reference/rest-apis/apps-api-doc.md">}}).
 
 Remember, you don't need to follow all these steps in each iteration. Depending on the changes, some iterations might only affect action scripts, leaving views and permissions unchanged. This is meant as a flexible guideline.
 

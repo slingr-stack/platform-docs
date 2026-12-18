@@ -12,9 +12,9 @@ toc: true
 weight: 30
 ---
 
-UI Services are client-side components designed to enhance the user interface (UI) features of the platform.
+UI Services are client-side components designed to enhance the user interface (UI) features of the legacy platform.
 
-The primary use case for UI Services is to facilitate interactions with external applications on the client side. For example, a UI Service could be created to interact with Twilio, allowing it to display an incoming call and enabling users to answer it directly within the platform's UI.
+The primary use case for UI Services is to facilitate interactions with external applications on the client side. For example, a UI Service could be created to interact with Twilio, allowing it to display an incoming call and enabling users to answer it directly within the legacy platform's UI.
 
 ## **Action definition**
 

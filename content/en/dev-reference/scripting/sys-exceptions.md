@@ -20,13 +20,13 @@ The **`sys.exceptions`** package comprises methods tailored for handling excepti
 
 This method retrieves the error code when the provided parameter is of the type **`sys.exceptions.ScriptException`**. If the parameter is of a different type, it returns **`null`**.
 
-The benefit of utilizing this method over directly invoking **`sys.exceptions.ScriptException.code()`** is that you are relieved from the concern of whether the exception is a platform-specific one or belongs to another category. In scenarios where the exception type is not certain, it's advisable to first verify if it's a platform exception prior to retrieving the code.
+The benefit of utilizing this method over directly invoking **`sys.exceptions.ScriptException.code()`** is that you are relieved from the concern of whether the exception is a platform-specific one or belongs to another category. In scenarios where the exception type is not certain, it's advisable to first verify if it's a legacy platform exception prior to retrieving the code.
 
 ##### Parameters
 
 Name|Type|Required|Description
 ---|---|---|---
-exception|[sys.exceptions.ScriptException](#sysexceptionsscriptexception) or Error|yes|The platform exception to get the code from or any other kind of throwable object.
+exception|[sys.exceptions.ScriptException](#sysexceptionsscriptexception) or Error|yes|The legacy platform exception to get the code from or any other kind of throwable object.
 
 ##### Returns
 
@@ -35,7 +35,7 @@ exception|[sys.exceptions.ScriptException](#sysexceptionsscriptexception) or Err
 ##### Samples
 
 ``` javascript
-// logs the code of a platform exception
+// logs the code of a legacy platform exception
 try {
   var query = sys.data.createQuery('entityThatDoesNotExist');
 } catch (e) {
@@ -60,13 +60,13 @@ try {
 
 This method retrieves the error message from the given exception. If the parameter is a string, the method returns that string. If the parameter is of type **`sys.exceptions.ScriptException`**, it returns the contained message. In the case of an object, the method provides its JSON representation. If none of these cases apply, the parameter is attempted to be cast to a string.
 
-The key advantage of utilizing this method, as opposed to directly invoking **`sys.exceptions.ScriptException.message()`**, is that you need not be concerned about whether the exception is a platform-specific one or belongs to another category. When the exception type is uncertain, it's advisable to first confirm whether it's a platform exception before retrieving the message.
+The key advantage of utilizing this method, as opposed to directly invoking **`sys.exceptions.ScriptException.message()`**, is that you need not be concerned about whether the exception is a platform-specific one or belongs to another category. When the exception type is uncertain, it's advisable to first confirm whether it's a legacy platform exception before retrieving the message.
 
 ##### Parameters
 
 Name|Type|Required|Description
 ---|---|---|---
-exception|[sys.exceptions.ScriptException](#sysexceptionsscriptexception) or Error|yes|The platform exception to get the message from or any other kind of throwable object.
+exception|[sys.exceptions.ScriptException](#sysexceptionsscriptexception) or Error|yes|The legacy platform exception to get the message from or any other kind of throwable object.
 
 ##### Returns
 
@@ -75,7 +75,7 @@ exception|[sys.exceptions.ScriptException](#sysexceptionsscriptexception) or Err
 ##### Samples
 
 ``` javascript
-// logs the message of a platform exception
+// logs the message of a legacy platform exception
 try {
   var query = sys.data.createQuery('entityThatDoesNotExist');
 } catch (e) {
@@ -103,7 +103,7 @@ This method returns an object containing supplementary information about the err
 
 Name|Type|Required|Description
 ---|---|---|---
-exception|[sys.exceptions.ScriptException](#sysexceptionsscriptexception) or Error|yes|The platform exception from which to extract additional information. While you can pass other throwable objects, please note that in such cases, there will be no additional information available, and the method will simply return an empty object.
+exception|[sys.exceptions.ScriptException](#sysexceptionsscriptexception) or Error|yes|The legacy platform exception from which to extract additional information. While you can pass other throwable objects, please note that in such cases, there will be no additional information available, and the method will simply return an empty object.
 
 
 ##### Returns
@@ -113,7 +113,7 @@ exception|[sys.exceptions.ScriptException](#sysexceptionsscriptexception) or Err
 ##### Samples
 
 ``` javascript
-// logs the message of a platform exception
+// logs the message of a legacy platform exception
 try {
   app.endpoints.http.post(params);
 } catch (e) {
@@ -148,7 +148,7 @@ if (record.field('state').val() != 'new') {
 
 ## **sys.exceptions.ScriptException**
 
-This type of object is thrown when errors occur within the platform or when dealing with known errors in scripts (such as validation scripts). Instances of this type contain an error code and a message.
+This type of object is thrown when errors occur within the legacy platform or when dealing with known errors in scripts (such as validation scripts). Instances of this type contain an error code and a message.
 
 ###  code()
 
@@ -169,7 +169,7 @@ This method retrieves the error code associated with the exception. The valid er
 ##### Samples
 
 ``` javascript
-// logs the code of a platform exception
+// logs the code of a legacy platform exception
 try {
   var query = sys.data.createQuery('entityThatDoesNotExist');
 } catch (e) {
@@ -189,7 +189,7 @@ Returns the error message.
 ##### Samples
 
 ``` javascript
-// logs the message of a platform exception
+// logs the message of a legacy platform exception
 try {
   var query = sys.data.createQuery('entityThatDoesNotExist');
 } catch (e) {

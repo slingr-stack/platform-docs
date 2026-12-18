@@ -20,7 +20,7 @@ methods:
       Additional parameters in case the translation contains placeholders. This placeholders must respecto this
       structure `{{placeholder}}`.
   returnType: string
-  returnDescription: The translated value for the given key in the language of current user, platform language or english. If key does not exist it will return an empty string.
+  returnDescription: The translated value for the given key in the language of current user, legacy platform language or english. If key does not exist it will return an empty string.
   throws:
   samples:
   - title: gets a translation for a key

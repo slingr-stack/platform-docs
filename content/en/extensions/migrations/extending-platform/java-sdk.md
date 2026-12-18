@@ -7,7 +7,7 @@ draft: false
 images: []
 menu:
   docs:
-    parent: "extending-platform"
+    parent: "extending-legacy platform"
 toc: true
 weight: 16
 ---
@@ -17,7 +17,7 @@ This document will guide through the creation of an endpoint using the Java SDK 
 
 To simplify the creation of a new endpoint, we provide a skeleton endpoint on GitHub. You can fork this repository, which contains the common features required for most endpoints. [Visit the repository here](https://github.com/slingr-stack/skeleton-endpoint).
 
-You can also explore our sample endpoints to understand the features available in the Slingr integrations framework:
+You can also explore our sample endpoints to understand the features available in the Legacy Platform integrations framework:
 
 - [Sample Endpoint](https://github.com/slingr-stack/sample-endpoint)
 - [Sample User Endpoint](https://github.com/slingr-stack/sample-user-endpoint)
@@ -37,7 +37,7 @@ The **`pom.xml`** contains several elements you might want to adjust:
 
 - **`groupId`**: This specifies your endpoint's group, which could be your company's group.
 - **`artifactId`**: This typically represents your endpoint's name for Maven.
-- **`version`**: This is your endpoint's version. You can leave it as **`1.0-SNAPSHOT`** since Slingr uses repository tags for versioning.
+- **`version`**: This is your endpoint's version. You can leave it as **`1.0-SNAPSHOT`** since Legacy Platform uses repository tags for versioning.
 - **`name`**: This is a human-readable name for your endpoint.
 - **`properties > build.main-class`**: If you modify the package of the main class **`io.sliongr.endpoints.skeleton.SkeletonLegacyService`** (which you probably will), update it to match the package (except for the class **`Runner`**). For example, if your endpoint's main class is **`yourcompany.endpoints.LegacyEndpoint`**, update it to **`yourcompany.endpoints.Runner`**.
 
@@ -46,7 +46,7 @@ The **`pom.xml`** contains several elements you might want to adjust:
 The **`endpoint.json`** file has at least two fields to update:
 
 - **`label`**: This is a user-friendly endpoint name.
-- **`name`**: This is the internal endpoint name used for registration in Slingr.
+- **`name`**: This is the internal endpoint name used for registration in Legacy Platform.
 
 For other settings, refer to the [Endpoint Features documentation]({{<ref "/extensions/migrations/extending-platform/common.md" >}}).
 
@@ -427,5 +427,5 @@ We are making the assumption that you are utilizing the skeleton endpoint templa
 
 ## **Exploring additional samples**
 
-Numerous endpoints have already been developed for the Slingr platform. Feel free to [browse through them](https://github.com/slingr-stack) to gain insights into the various features offered by the endpoints framework.
+Numerous endpoints have already been developed for the Legacy Platform. Feel free to [browse through them](https://github.com/slingr-stack) to gain insights into the various features offered by the endpoints framework.
 

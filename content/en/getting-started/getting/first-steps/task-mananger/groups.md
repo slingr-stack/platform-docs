@@ -11,7 +11,7 @@ menu:
 weight: 140
 toc: true
 ---
-In this section, we'll cover how to set up permissions in your Slingr app. We'll create a new field for tasks to identify the user assigned to each task. Additionally, we'll create two groups: Manager and Support. The users in the Manager group will have access to all tasks, while the users in the Support group will only be able to see tasks assigned to them and won't be able to reassign tasks or change the task title.
+In this section, we'll cover how to set up permissions in your Legacy Platform app. We'll create a new field for tasks to identify the user assigned to each task. Additionally, we'll create two groups: Manager and Support. The users in the Manager group will have access to all tasks, while the users in the Support group will only be able to see tasks assigned to them and won't be able to reassign tasks or change the task title.
 
 ### Create the field "Assignee" on tasks
 

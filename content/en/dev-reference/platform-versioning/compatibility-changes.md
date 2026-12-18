@@ -1,6 +1,6 @@
 ---
 title: "Compatibility changes"
-description: "List of platform changes that may affect apps compatibility"
+description: "List of legacy platform changes that may affect apps compatibility"
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2020-11-16T13:59:39+01:00
 draft: false
@@ -12,7 +12,7 @@ toc: true
 weight: 158
 ---
 
-The Slingr team regularly updates the platform new features, bug fixes, and improvements. Some of those changes can affect the compatibility with your app.
+The Legacy Platform team regularly updates the legacy platform new features, bug fixes, and improvements. Some of those changes can affect the compatibility with your app.
 It is important that developers pay attention to these changes.
 
 ### **Release 464**

@@ -7,7 +7,7 @@ draft: false
 images: []
 menu:
   docs:
-    parent: "extending-platform"
+    parent: "extending-legacy platform"
 toc: true
 weight: 15
 ---
@@ -49,7 +49,7 @@ These settings form the foundation of the endpoint configuration. Below, you'll 
 
 - **`label`**: This represents the visible name assigned to the endpoint.
 - **`name`**: The internal identifier of the endpoint, determining its endpoint type. Typically in lowercase with hyphens.
-- **`apiVersion`**: Specifies the API version for communication with the Slingr Platform. Currently, the only valid value is **`v1`**.
+- **`apiVersion`**: Specifies the API version for communication with the Legacy Platform Platform. Currently, the only valid value is **`v1`**.
 - **`configurationType`**: Indicates whether the configuration applies per app or at the user-level. The following options are available:
   - **`GLOBAL`**: Select this option if the endpoint configuration is exclusive to the app level (within the app builder).
   - **`PER_USER`**: Opt for this option if, in addition to the global configuration, each user requires specific settings to establish a connection to the endpoint. For instance, this scenario applies to the Google Calendar endpoint, where users need to authorize the endpoint individually using OAuth.
@@ -89,7 +89,7 @@ Within this section, you can define different profiles for a single endpoint. Es
 In addition to these settings, there are other configuration options available for the endpoint's deployment:
 
 - **`allowMultipleInstances`**: This can be set to **`true`** or **`false`**. When set to **`true`**, multiple instances of the endpoint can be configured. Requests will be distributed among instances, so the endpoint should not maintain any instance-specific state. For greater reliability, consider setting this to **`false`**, enabling it only when scaling is necessary and when instance statelessness is ensured.
-- **`type`**: Indicates the technology used for the endpoint. This information enables the platform to perform the appropriate build for the endpoint. Possible values include: **`java`**, **`java8`**, **`java11`**, and **`nodejs`**.
+- **`type`**: Indicates the technology used for the endpoint. This information enables the legacy platform to perform the appropriate build for the endpoint. Possible values include: **`java`**, **`java8`**, **`java11`**, and **`nodejs`**.
 
 ## **Descriptor file stores**
 
@@ -840,7 +840,7 @@ Options:
 
 - **`allowToSelectDirection`**: If set to **`true`**, a button group will be displayed, allowing the selection of one of three possible values:
   - **`App to Endpoint`**: Changes in the app are synchronized to the endpoint.
-  - **`Endpoint to App`**: Changes on the endpoint side must be synced to the Slingr app.
+  - **`Endpoint to App`**: Changes on the endpoint side must be synced to the Legacy Platform app.
   - **`Both`**: If **`allowToSelectDirection`** is **`false`**, the **`defaultDirection`** field is required.
 - **`defaultDirection`**: This field indicates the default synchronization direction. It can be set to **`appTolegacyService`**, **`endpointToApp`**, or **`both`**.
 - **`recordNameField`**: Specifies which of the root fields will be used in the entity as the record name. This value is only used when clicking the **`Create entity`** button.

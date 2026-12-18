@@ -11,11 +11,11 @@ menu:
 toc: true
 ---
 
-External applications can access the Slingr App API through OAuth requests. We refer to these applications as OAuth Apps.
+External applications can access the Legacy Platform App API through OAuth requests. We refer to these applications as OAuth Apps.
 
 Follow the steps below to acquire and refresh the Access Token.
 
-## **In the Slingr app**
+## **In the Legacy Platform app**
 
 #### 1) Enabling OAuth support in builder and creating scopes
 
@@ -30,7 +30,7 @@ Groups | Here, you can define the groups associated with the OAuth App. Security
 
 Remember to save your changes after making modifications.
 
-#### 2) Registering the OAuth app in the Slingr app
+#### 2) Registering the OAuth app in the Legacy Platform app
 
 Once OAuth is enabled, head to the Runtime section. In the secondary menu, locate **`OAuth Apps`**.
 
@@ -64,7 +64,7 @@ In this URL:
 - **`env`** is the environment name (e.g., **`dev`** or **`prod`**).
 - **`client_id`** should be the client id specified in the OAuth App.
 
-If an OAuth Authorization exists for the user and the OAuth App, a form requesting the user's authorization for the OAuth App will be displayed. If the OAuth authorization is revoked from the Slingr App, the authorization form will reappear.
+If an OAuth Authorization exists for the user and the OAuth App, a form requesting the user's authorization for the OAuth App will be displayed. If the OAuth authorization is revoked from the Legacy Platform App, the authorization form will reappear.
 
 After the user's authorization, a callback URL containing the **`authorization_code`** will be invoked from the Authorize page.
 
@@ -169,7 +169,7 @@ HTTP Status Code | Description
 --- | ---
 200 | Request successfully processed; no errors occurred.
 400 | Invalid client ID. Double-check the accuracy of the client ID.
-400 | OAuth is not enabled. Ensure that OAuth support is enabled for the Slingr app.
+400 | OAuth is not enabled. Ensure that OAuth support is enabled for the Legacy Platform app.
 400 | Invalid authorization code. The provided authorization code is invalid. Obtain a new one using the authorize URL.
 400 | Authorization code has expired.
 400 | App is not authorized by the user.

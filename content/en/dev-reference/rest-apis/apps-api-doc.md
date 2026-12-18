@@ -12,7 +12,7 @@ toc: true
 weight: 142
 ---
 
-Developers who want to interact with your app's [REST API]({{<ref "/dev-reference/rest-apis/apps-api.md">}}) need essential information about entities, fields, actions, permissions, and more. However, this critical information is typically locked within the app builder and inaccessible to external developers. To bridge this gap, Slingr offers a solution to auto-generate comprehensive REST API documentation, providing all the details required for seamless API interaction.
+Developers who want to interact with your app's [REST API]({{<ref "/dev-reference/rest-apis/apps-api.md">}}) need essential information about entities, fields, actions, permissions, and more. However, this critical information is typically locked within the app builder and inaccessible to external developers. To bridge this gap, Legacy Platform offers a solution to auto-generate comprehensive REST API documentation, providing all the details required for seamless API interaction.
 
 ## **Understanding REST APIs**
 

@@ -19,7 +19,7 @@ Interactions provide a straightforward way to interact with UI fields and contro
 An interaction belongs to a specific view and allows you to define scripts that modify the UI fields. Multiple interactions can be configured for a single view, enabling complex dynamic behaviors.
 
 {{< notes type="note" >}}
- Interactions are momentaneously only supported in [**Flex record views**]({{<ref "/dev-reference/user-interface/flex-views/flex-record-views">}}) and [**Flex action views**]({{<ref "/dev-reference/user-interface/flex-views/flex-action-views">}}). Next platform versions will support regular views as well.
+ Interactions are momentaneously only supported in [**Flex record views**]({{<ref "/dev-reference/user-interface/flex-views/flex-record-views">}}) and [**Flex action views**]({{<ref "/dev-reference/user-interface/flex-views/flex-action-views">}}). Next legacy platform versions will support regular views as well.
 {{< /notes >}}
 
 ## **Interaction settings**

@@ -29,7 +29,7 @@ data|object|no|A map of properties that will be sent as the data of the event.
 
 ##### Returns
 
-**`string`** - The translated value for the provided key in the language of the current user, platform language, or English. If the key does not exist, it will return an empty string.
+**`string`** - The translated value for the provided key in the language of the current user, legacy platform language, or English. If the key does not exist, it will return an empty string.
 
 ##### Samples
 

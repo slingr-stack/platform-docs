@@ -4,7 +4,7 @@ summary: Creates a user
 description: |
   Creates a user. You must be a developer or have permissions to manage users.
 
-  New users will be created as active and will have the Slingr identity provider by default, unless a list of
+  New users will be created as active and will have the Legacy Platform identity provider by default, unless a list of
   identity providers is specified.
 request:
   description:
@@ -77,7 +77,7 @@ response:
         {
           "id": "__slingr__",
           "name": "slingr",
-          "label": "Slingr",
+          "label": "Legacy Platform",
           "externalId": null
         }
       ],
@@ -160,7 +160,7 @@ samples:
             {
               "id": "__slingr__",
               "name": "slingr",
-              "label": "Slingr",
+              "label": "Legacy Platform",
               "externalId": null
             }
           ],

@@ -10,18 +10,18 @@ methods:
       Otherwise return `null`.
       
       The advantage of using this method instead of just calling `sys.exceptions.ScriptException.code()` is that you don't
-      need to worry if it is a platform exception or any other kind of exceptions. Otherwise you should first check it is
-      a platform exception before fetching the code.
+      need to worry if it is a legacy platform exception or any other kind of exceptions. Otherwise you should first check it is
+      a legacy platform exception before fetching the code.
     parameters:
       - name: exception
         type: sys.exceptions.ScriptException|Error
         required: yes
-        description: The platform exception to get the code from or any other kind of throwable object.
+        description: The legacy platform exception to get the code from or any other kind of throwable object.
     returnType: string
     returnDescription: The code of the exception or `null`.
     throws:
     samples:
-      - title: logs the code of a platform exception
+      - title: logs the code of a legacy platform exception
         code: |
           try {
             var query = sys.data.createQuery('entityThatDoesNotExist');
@@ -44,18 +44,18 @@ methods:
       tries to cast the parameter to a string.
       
       The advantage of using this method instead of just calling `sys.exceptions.ScriptException.message()` is that you don't
-      need to worry if it is a platform exception or any other kind of exceptions. Otherwise you should first check it is
-      a platform exception before fetching the message.
+      need to worry if it is a legacy platform exception or any other kind of exceptions. Otherwise you should first check it is
+      a legacy platform exception before fetching the message.
     parameters:
       - name: exception
         type: sys.exceptions.ScriptException|Error
         required: yes
-        description: The platform exception to get the message from or any other kind of throwable object.
+        description: The legacy platform exception to get the message from or any other kind of throwable object.
     returnType: string|object
     returnDescription: The message of the exception, a JSON object, or just the string representation.
     throws:
     samples:
-      - title: logs the message of a platform exception
+      - title: logs the message of a legacy platform exception
         code: |
           try {
             var query = sys.data.createQuery('entityThatDoesNotExist');

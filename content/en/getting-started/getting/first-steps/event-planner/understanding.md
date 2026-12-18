@@ -1,6 +1,6 @@
 ---
 title: "About - Event Planner"
-description: "Welcome to the Slingr Event Planner Tutorial"
+description: "Welcome to the Legacy Platform Event Planner Tutorial"
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2020-11-16T13:59:39+01:00
 draft: false
@@ -12,11 +12,11 @@ weight: 10
 toc: true
 ---
 
-In this comprehensive tutorial, we will be working with the default app provided to all Slingr developers - the "Event Planner" app. Our goal is to empower you with the full potential of Slingr and guide you through your initial steps with the platform. If you haven't created a Slingr account yet, you can easily create one [here](https://developer-portal.slingrs.io/signUp.html).
+In this comprehensive tutorial, we will be working with the default app provided to all Legacy Platform developers - the "Event Planner" app. Our goal is to empower you with the full potential of Legacy Platform and guide you through your initial steps with the legacy platform. If you haven't created a Legacy Platform account yet, you can easily create one [here](https://developer-portal.slingrs.io/signUp.html).
 
 ### What is the "Event Planner" App?
 
-The "Event Planner" app is a powerful application that comes pre-built with your new Slingr account. It serves as an excellent starting point for new users, showcasing the capabilities of the Slingr platform. In this tutorial, we will enhance the functionality of the "Event Planner" app step by step.
+The "Event Planner" app is a powerful application that comes pre-built with your new Legacy Platform account. It serves as an excellent starting point for new users, showcasing the capabilities of the Legacy Platform. In this tutorial, we will enhance the functionality of the "Event Planner" app step by step.
 
 ---
 ### App Features

@@ -370,7 +370,7 @@ methods:
 
     If you don't specify the callback parameter you should always release the lock using <<sys.data.unlock()>> and
     you should do that in a `finally` block to make sure that happens. However, in case you forget to do it, the
-    platform will free the locks at the end of the script execution if that was not done before.
+    legacy platform will free the locks at the end of the script execution if that was not done before.
   parameters:
   - name: callback
     type: function

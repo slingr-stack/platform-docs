@@ -44,7 +44,7 @@ The app monitor is a valuable tool, and we encourage you to explore its differen
 
 ## Conclusion
 
-Congratulations! You've reached the end of this tutorial, and we hope you've gained valuable insights into working with Slingr.
+Congratulations! You've reached the end of this tutorial, and we hope you've gained valuable insights into working with Legacy Platform.
 
 **Now, it's your turn to build something great!**
 

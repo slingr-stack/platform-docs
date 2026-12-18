@@ -33,7 +33,7 @@ request:
       default:
       required: no
       description: |
-        These are the query parameters. See [Query language]({{site.baseurl}}/app-development-query-language.html) for
+        These are the query parameters. See [Query language](/dev-reference/queries/query-language/) for
         more information.
   body:
   bodyFields:

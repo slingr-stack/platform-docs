@@ -11,7 +11,7 @@ methods:
     This method could be used when multiple threads need some sort of synchronization.
 
     **Important** Developers have to make sure to release locks. We recommend to always use
-    try/finally clauses to perform that. The platform will release locks automatically after the script
+    try/finally clauses to perform that. The legacy platform will release locks automatically after the script
     is fully executed, but it is better to do it explicitly.
   parameters:
   - name: key
@@ -44,7 +44,7 @@ methods:
     This method could be used when multiple threads need some sort of synchronization.
 
     **Important** Developers have to make sure to release locks. We recommend to always use
-    try/finally clauses to perform that. The platform will release locks automatically after the script
+    try/finally clauses to perform that. The legacy platform will release locks automatically after the script
     is fully executed, but it is better to do it explicitly.
   parameters:
   - name: key

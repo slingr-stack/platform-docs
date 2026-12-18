@@ -593,7 +593,7 @@ In the REST API, you can utilize the **`_format`** parameter to specify the form
 - **`native`**: Returns the "raw" values for each field. For example, a date-time field will be returned as milliseconds. This is the default format.
 - **`plainText`**: Returns field values converted to strings using the display options of each field. For example, a date-time field will be returned as a string based on the field's display options.
 
-The **`plainText`** format is useful when you need to display information to users in an external application outside of the Slingr runtime, and you do not want to handle formatting.
+The **`plainText`** format is useful when you need to display information to users in an external application outside of the Legacy Platform runtime, and you do not want to handle formatting.
 
 {{< query_sample
   id="24"

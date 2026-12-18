@@ -52,7 +52,7 @@ methods:
   description: |
     Sets the maximum number of records to be retrieved.
 
-    Please check [Limit size]({{site.baseurl}}/app-development-query-language.html#limit-size) for more information
+    Please check [Limit size](/dev-reference/queries/query-language/#limit-size) for more information
     on how it works.
   parameters:
   - name: size
@@ -79,7 +79,7 @@ methods:
   description: |
     Sets the number of records to be skipped.
 
-    Please check [Skip records]({{site.baseurl}}/app-development-query-language.html#skip-records) for more information
+    Please check [Skip records](/dev-reference/queries/query-language/#skip-records) for more information
     on how it works.
   parameters:
   - name: size
@@ -106,7 +106,7 @@ methods:
   description: |
     Sets the field and direction to sort results.
 
-    Please check [Sorting]({{site.baseurl}}/app-development-query-language.html#sorting) for more information
+    Please check [Sorting](/dev-reference/queries/query-language/#sorting) for more information
     on how it works.
   parameters:
   - name: sortField
@@ -137,7 +137,7 @@ methods:
   description: |
     Allows to select which fields should be fetched.
 
-    Please check [Select fields to fetch]({{site.baseurl}}/app-development-query-language.html#select-fields-to-fetch)
+    Please check [Select fields to fetch](/dev-reference/queries/query-language/#select-fields-to-fetch)
     for more information on how it works.
   parameters:
   - name: paths
@@ -166,7 +166,7 @@ methods:
     that in order to match the whole sentence you need to enclose it with double quotes. This is only allowed for
     entities with global search enabled.
 
-    Please check [Global search]({{site.baseurl}}/app-development-query-language.html#global-search)
+    Please check [Global search](/dev-reference/queries/query-language/#global-search)
     for more information on how it works.
   parameters:
   - name: value
@@ -193,7 +193,7 @@ methods:
   description: |
     Allows to specify a complex query where it is possible to mix AND and OR expressions.
 
-    Please check [Complex queries]({{site.baseurl}}/app-development-query-language.html#complex-queries)
+    Please check [Complex queries](/dev-reference/queries/query-language/#complex-queries)
     for more information on how it works.
   parameters:
   - name: complexQueryOrFunction

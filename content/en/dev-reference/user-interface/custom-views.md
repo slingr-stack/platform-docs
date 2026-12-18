@@ -180,7 +180,7 @@ sys.ws.del('/data/companies/' + company.id, function(company) {
 
 #####  `createRecord(entityName, data, done, error)`**
 
-This function utilizes the previously described **`POST`** method to create a new record for a specified entity. Once the record is created, it reports back to the platform.
+This function utilizes the previously described **`POST`** method to create a new record for a specified entity. Once the record is created, it reports back to the legacy platform.
 
 ##### Parameters
 
@@ -214,7 +214,7 @@ sys.ui.createRecord("contacts", newRecord, function (contact) {
 
 #####  `updateRecord(entityName, data, done, error)`**
 
-This function employs the previously described **`PUT`** method to update a specific record within a designated entity. After the update is performed, it reports back to the platform.
+This function employs the previously described **`PUT`** method to update a specific record within a designated entity. After the update is performed, it reports back to the legacy platform.
 
 ##### Parameters
 
@@ -440,10 +440,10 @@ You can designate a custom view as a create CRUD action view within a **`Grid Vi
 
 ```javascript
 window.addEventListener('message', function (event) {
-//We wait for a message from the platform to let us know the Create Button has been pressed
+//We wait for a message from the legacy platform to let us know the Create Button has been pressed
   if (event.data.eventType) {
     if (event.data.eventType === 'add') {
-//This is a method we should implement to save the new data and then comunicate it back to the platform
+//This is a method we should implement to save the new data and then comunicate it back to the legacy platform
         self.createRecord();
     }
 // Logs the context. This happened once the custom view is fully rendered
@@ -456,14 +456,14 @@ window.addEventListener('message', function (event) {
 ```
 <br>
 
-Once you're listening to the **`add`** event, it's time to implement the required functionality. Custom views provide a utility method for creating new records and subsequently notifying the platform. For further details, refer to the **`Custom View`** section.
+Once you're listening to the **`add`** event, it's time to implement the required functionality. Custom views provide a utility method for creating new records and subsequently notifying the legacy platform. For further details, refer to the **`Custom View`** section.
 
 **Sample of an implementation of a createRecord() method**
 
 ```javascript
 self.createRecord = function () {
   console.log('creating new record from REST API');
-  //Custom view method to create a record and inform back to the platform
+  //Custom view method to create a record and inform back to the legacy platform
   sys.ui.createRecord(entity.name, newRecord, function (recordCreated) {
       console.log("ON SUCCESS RECORD: " + JSON.stringify(recordCreated));
   }, function (error) {
@@ -481,10 +481,10 @@ You have the option to designate a custom view as an edit CRUD action view withi
 
 ```javascript
 window.addEventListener('message', function (event) {
-//We wait for a message from the platform to let us know the Save Button has been pressed
+//We wait for a message from the legacy platform to let us know the Save Button has been pressed
   if (event.data.eventType) {
     if (event.data.eventType === 'edit') {
-//This is a method we should implement to save the new data and then comunicate it back to the platform
+//This is a method we should implement to save the new data and then comunicate it back to the legacy platform
         self.updateRecord();
     }
 // Logs the context. This happened once the custom view is fully rendered
@@ -498,14 +498,14 @@ window.addEventListener('message', function (event) {
 ```
 <br>
 
-Once you're listening to the **`edit`** event, it's time to implement the required functionality. Custom views offer a utility method for updating records and subsequently notifying the platform. For further details, refer to the **`Custom View`** section.
+Once you're listening to the **`edit`** event, it's time to implement the required functionality. Custom views offer a utility method for updating records and subsequently notifying the legacy platform. For further details, refer to the **`Custom View`** section.
 
 **Sample of an implementation of a updateRecord() method**
 
 ``` javascript
 self.createRecord = function () {
   console.log('creating new record from REST API');
-//Custom view method to create a record and inform back to the platform
+//Custom view method to create a record and inform back to the legacy platform
   sys.ui.createRecord(entity.name, newRecord, function (recordCreated) {
       console.log("ON SUCCESS RECORD: " + JSON.stringify(recordCreated));
   }, function (error) {

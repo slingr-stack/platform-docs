@@ -52,7 +52,7 @@ In this section, we will explore how the actions implemented in the previous sec
 
 **That's it! We have finished this small tutorial.**
 
-The purpose of this tutorial was to guide you through your first steps with Slingr. If you're interested, there's an additional section where we make a small improvement to our app.
+The purpose of this tutorial was to guide you through your first steps with Legacy Platform. If you're interested, there's an additional section where we make a small improvement to our app.
 
 Feel free to join me in the next section: [Small Improvement (Optional)](/getting-started/getting/first-steps/event-planner/small/).
 

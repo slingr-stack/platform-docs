@@ -80,7 +80,7 @@ String templates, also known as template literals, enable you to create strings 
 With string templates, you can easily interpolate variables and expressions directly into your strings, making the process of string building simpler and cleaner. Here's a basic example:
 
 ```js
-let name = 'Slingr'
+let name = 'Legacy Platform'
 
 let message = `Hello ${name}!!!`
 

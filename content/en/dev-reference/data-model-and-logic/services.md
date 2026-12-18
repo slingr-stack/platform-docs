@@ -12,7 +12,7 @@ toc: true
 weight: 28
 ---
 
-Services are essential components that run alongside your application. They possess their own set of resources and are primarily designed to extend the capabilities of the platform.
+Services are essential components that run alongside your application. They possess their own set of resources and are primarily designed to extend the capabilities of the legacy platform.
 
 The most common use case for services is to facilitate connections between your application and external apps by enabling the sending, receiving, and fetching of data through external APIs. For instance, you can create a service to manage HTTP requests or to generate PDF files.
 
@@ -32,7 +32,7 @@ This is the internal name of the service, used in the JavaScript API. It should 
 
 ### Instance type
 
-The HTTP service, for instance, offers two instance types: dedicated and shared. Shared instances do not require deployment configuration and use a platform component, while dedicated instances have specific components deployed for exclusive app usage, incurring additional costs.
+The HTTP service, for instance, offers two instance types: dedicated and shared. Shared instances do not require deployment configuration and use a legacy platform component, while dedicated instances have specific components deployed for exclusive app usage, incurring additional costs.
 
 ### Initial status
 
@@ -52,7 +52,7 @@ This JSON representation holds service-specific configurations.
 
 ### Token
 
-This token is used to validate messages exchanged between the service and the platform.
+This token is used to validate messages exchanged between the service and the legacy platform.
 
 For example, if you have a service named **`'fullcontact,'`** you can access its properties as follows:
 

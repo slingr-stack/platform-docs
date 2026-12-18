@@ -1,10 +1,10 @@
 # Meta Data for SEO
 
 ## Homepage
-title = "Slingr"
+title = "Legacy Platform Docs"
 titleSeparator = "-"
-titleAddition = "Legacy Platform Docs"
-description = "Documentation for the legacy Slingr platform, kept online for existing applications."
+titleAddition = "Documentation"
+description = "Documentation for the Legacy Platform, kept online for existing applications."
 
 ## Documentation
 # docsVersion = "0.3"
@@ -13,7 +13,7 @@ description = "Documentation for the legacy Slingr platform, kept online for exi
 images = ["slingr-docs-og.png"]
 ogLocale = "en_US"
 domainTLD = "platform-docs.slingr.io"
-titleHome = "Slingr Legacy Platform Docs"
+titleHome = "Legacy Platform Documentation"
 
 ## Twitter Cards
 twitterSite = ""
@@ -22,8 +22,8 @@ twitterCreator = ""
 ## JSON-LD
 # schemaType = "Person"
 schemaType = "Organization"
-schemaName = "Slingr"
-schemaAuthor = "Slingr"
+schemaName = "Legacy Platform"
+schemaAuthor = "Legacy Platform"
 schemaAuthorTwitter = ""
 schemaAuthorLinkedIn = "https://www.linkedin.com/company/slingr"
 schemaAuthorGitHub = "https://github.com/slingr-stack"
@@ -75,7 +75,7 @@ defaultImage = "default-image.png" # put in `./assets/images/`
 fillImage = "1270x740 Center" # normalize image size
 
 # Footer
-footer = "©2023 Slingr. All rights reserved. Site last generated: Sep 26, 2023"
+footer = "©2023 Legacy Platform. All rights reserved. Site last generated: Sep 26, 2023"
 # Feed
 copyRight = "Copyright (c) 2020-2021 Henk Verlinde"
 

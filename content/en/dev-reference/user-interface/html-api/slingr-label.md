@@ -1,5 +1,5 @@
 ---
-title: "Slingr label"
+title: "Legacy Platform label"
 description: "Detailed explanation of the slingr label component and it's settings."
 date: 2024-11-06T13:59:39+01:00
 lastmod: 2024-11-06T13:59:39+01:00
@@ -36,7 +36,7 @@ The `<slingr-label>` custom HTML tag allows developers to easily insert a label 
 ### **Examples**
 
 ```html
-<slingr-label label-style="primary" text="Slingr"></slingr-label>
+<slingr-label label-style="primary" text="Legacy Platform"></slingr-label>
 <slingr-label label-style="danger" text="Stopped"></slingr-label>
 <slingr-label label-style="warning" text="Errors found"></slingr-label>
 ```

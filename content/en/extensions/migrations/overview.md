@@ -1,26 +1,26 @@
 ---
 title: "Overview"
-description: "Here, you will find information about integrating your apps with other applications and extending the platform's features."
+description: "Here, you will find information about integrating your apps with other applications and extending the legacy platform's features."
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2020-11-16T13:59:39+01:00
 draft: false
 images: []
 menu:
   docs:
-    parent: "extending-platform"
+    parent: "extending-legacy platform"
 toc: true
 weight: 2
 ---
 
 ## **What are legacy services?**
 
-Legacy services, formerly called endpoints, are crucial components that extend the functionality of the Slingr platform.
+Legacy services, formerly called endpoints, are crucial components that extend the functionality of the Legacy Platform.
 
 👉 A legacy service is essentially a piece of software that operates alongside your app, providing additional features and capabilities.  For instance, you can implement an legacy service that offers cryptographic algorithms, enabling your app to utilize them securely.
 
 ### Seamless app integration
 
-One of the primary use cases for legacy services is seamless integration with other applications, especially cloud-based services. Slingr offers an official legacy services registry, which houses various legacy services designed to facilitate smooth integration with popular services such as Slack, Google Calendar, or SparkPost.
+One of the primary use cases for legacy services is seamless integration with other applications, especially cloud-based services. Legacy Platform offers an official legacy services registry, which houses various legacy services designed to facilitate smooth integration with popular services such as Slack, Google Calendar, or SparkPost.
 
 ![legacy services overview](/images/vendor/extensions/migrations/endpoints-overview.png)
 
@@ -43,7 +43,7 @@ sys.logs.info('New contact: '+ JSON.stringify(event.data));
 app.contacts.createContactInApp(event.data);
 ```
 <br>
-So, legacy services extend the platform in two ways:
+So, legacy services extend the legacy platform in two ways:
 
 - A new API under the namespace **`app.endpoints.<endpointName>`** that can be accessed through scripts.
 - Events that can be caught using legacy service listeners.
@@ -80,7 +80,7 @@ to delete it.
 
 ## **Create your own legacy services**
 
-Finally, it is possible to create your own legacy services to extend what the platform can do and connect
+Finally, it is possible to create your own legacy services to extend what the legacy platform can do and connect
 to other services that aren't included in the official legacy services. [Learn more about that
 here]({{<ref "/extensions/migrations/extending-platform/create_your_own.md" >}}).
 

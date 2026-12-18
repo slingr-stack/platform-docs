@@ -12,7 +12,7 @@ toc: true
 weight: 22
 ---
 
-Entities are the fundamental concept in a Slingr app. They define both the data structure and the behavior of an app. Entities can represent various entities like companies, people, tasks, projects, and more.
+Entities are the fundamental concept in a Legacy Platform app. They define both the data structure and the behavior of an app. Entities can represent various entities like companies, people, tasks, projects, and more.
 
 Once an entity is created, you can create records within that entity. For instance, if you have an entity named **`companies`**, each individual company under that entity will be treated as a record.
 
@@ -43,7 +43,7 @@ This name serves various purposes within the app:
 
 Changing the entity's name impacts all of the above aspects.
 
-Database changes are handled automatically by the platform when changes are pushed, eliminating the need for manual intervention.
+Database changes are handled automatically by the legacy platform when changes are pushed, eliminating the need for manual intervention.
 
 Changes in the REST API are also managed automatically. However, if external apps are using the REST API, those apps might require adjustments.
 
@@ -288,7 +288,7 @@ This flag allows to configure the behavior when data **it’s being generated**.
 
 Fields define what information will be stored in records of the entity.
 
-Slingr allows to have more complex structures than you usually can use in traditional
+Legacy Platform allows to have more complex structures than you usually can use in traditional
 relational database. For example it is allowed to have multi-valued fields as well as
 nested fields. These features make it is easy to define a more natural model.
 

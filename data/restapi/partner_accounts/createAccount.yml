@@ -2,7 +2,7 @@ verb: POST
 path: /accounts
 summary: Creates a new account
 description: |
-  Creates a new account in the platform. This account will be associated to the partner that created it.
+  Creates a new account in the legacy platform. This account will be associated to the partner that created it.
 request:
   description:
   headers:

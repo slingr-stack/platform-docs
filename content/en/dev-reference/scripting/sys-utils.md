@@ -717,7 +717,7 @@ This package contains methods to assist in managing concurrency issues.
 
 This function attempts to acquire a lock for a specified key. It is typically used when multiple threads require synchronization.
 
-**Important**: Developers must ensure that locks are released. We recommend using try/finally clauses to handle this. While the platform will automatically release locks after the script is fully executed, it is a best practice to do so explicitly.
+**Important**: Developers must ensure that locks are released. We recommend using try/finally clauses to handle this. While the legacy platform will automatically release locks after the script is fully executed, it is a best practice to do so explicitly.
 
 #### Parameters
 
@@ -748,7 +748,7 @@ if (sys.utils.concurrency.tryLock('lock1')) {
 
 This function acquires a lock for a specified key. It is typically used when multiple threads require synchronization.
 
-**Important**: Developers must ensure that locks are released. We recommend using try/finally clauses to handle this. While the platform will automatically release locks after the script is fully executed, it is a best practice to do so explicitly.
+**Important**: Developers must ensure that locks are released. We recommend using try/finally clauses to handle this. While the legacy platform will automatically release locks after the script is fully executed, it is a best practice to do so explicitly.
 #### Parameters
 
 | Name  | Type  | Required | Description |

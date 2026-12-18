@@ -12,7 +12,7 @@ toc: true
 weight: 23
 ---
 
-Fields serve as the fundamental units of data in Slingr apps. They primarily define the
+Fields serve as the fundamental units of data in Legacy Platform apps. They primarily define the
 structure of entities, but also find utility in other contexts, such as parameters within actions.
 
 A pivotal attribute of a field is its type, which determines the available options, rules,

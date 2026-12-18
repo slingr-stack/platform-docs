@@ -177,9 +177,7 @@ Widgets can react to UI messages, commonly used for refreshing data or applying 
 
 You can send a message to refresh the widget using its default settings. These messages are sent to the dashboard container and propagated to each widget.
 
-Additionally, you can include a filter parameter to be applied to the data query. This query can be a [query]({{site.baseurl}}/app
-
--development-js-api-data.html#sys.data.Query) object or a query map. The filter is applied only if the entity matches the widget's entity. Refer to the [Query Language]({{<ref "/dev-reference/queries/query-language.md">}}) for details.
+Additionally, you can include a filter parameter to be applied to the data query. This query can be a [query](/dev-reference/scripting/sys-data/#sys.data.Query) object or a query map. The filter is applied only if the entity matches the widget's entity. Refer to the [Query Language]({{<ref "/dev-reference/queries/query-language.md">}}) for details.
 
 To apply filters, set the **`widgetContainer`** with a list of objects, each describing the container's **`name`** and the **`filter`** to be applied to each widget. You can also send a **`title`** to update the widget title.
 

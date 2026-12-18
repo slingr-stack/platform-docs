@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Explanation of navigation options in Slingr apps."
+description: "Explanation of navigation options in Legacy Platform apps."
 date: 2020-11-16T13:59:39+01:00
 lastmod: 2020-11-16T13:59:39+01:00
 draft: false
@@ -14,7 +14,7 @@ weight: 45
 
 Navigation within your app refers to how users can access different views.
 
-Slingr offers three primary navigation methods:
+Legacy Platform offers three primary navigation methods:
 
 - **`Main Menu`**: This menu is positioned on the left side of the app. Its visibility depends on the device's screen size; it may be hidden on smaller screens. You can add menu items at the root level or use menu groups to introduce one level of nesting.
 - **`Header menu`**: Found in the top-right area of the app, this menu allows you to add menu items and also menu groups, actions, links to views and system actions like `Logout` or `My profile`.

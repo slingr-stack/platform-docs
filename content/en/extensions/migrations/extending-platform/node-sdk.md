@@ -7,7 +7,7 @@ draft: false
 images: []
 menu:
   docs:
-    parent: "extending-platform"
+    parent: "extending-legacy platform"
 toc: true
 weight: 17
 ---
@@ -27,7 +27,7 @@ If you've chosen to use the skeleton endpoint, there are a few adjustments you m
 The **`package.json`** file contains several elements that you might need to modify:
 
 - **`name`**: This is a user-friendly name for your endpoint.
-- **`version`**: This indicates the version of your endpoint. You can leave it as **`1.0.0`** since this version isn't related to the versions registered in Slingr; Slingr employs the tags in your repository instead.
+- **`version`**: This indicates the version of your endpoint. You can leave it as **`1.0.0`** since this version isn't related to the versions registered in Legacy Platform; Legacy Platform employs the tags in your repository instead.
 - **`description`**: Provide a description for what this endpoint is all about.
 - **`scripts`**: This section allows you to set up execution scripts for your endpoints or tests.
 - **`keywords`**: You can specify keywords relevant to your endpoint here.
@@ -37,7 +37,7 @@ The **`package.json`** file contains several elements that you might need to mod
 The **`endpoint.json`** file contains at least two fields that require updates:
 
 - **`label`**: This is the user-friendly name of the endpoint.
-- **`name`**: This is the internal endpoint name, and it must correspond with the name you use to register the endpoint in Slingr.
+- **`name`**: This is the internal endpoint name, and it must correspond with the name you use to register the endpoint in Legacy Platform.
 
 For a better understanding of the other settings, refer to the [Endpoints Features]({{<ref "/extensions/migrations/extending-platform/common.md" >}}) section.
 
@@ -177,7 +177,7 @@ To ensure secure access to your endpoints, it's advisable to incorporate a form 
 
 ### File handling
 
-The app provides utilities within the **`files`** property to facilitate the uploading and downloading of files. Depending on whether you intend to process these actions synchronously or asynchronously, you can either **`await`** the service or manage the response within the **`then()`** block. Subsequently, you can dispatch an event to the platform.
+The app provides utilities within the **`files`** property to facilitate the uploading and downloading of files. Depending on whether you intend to process these actions synchronously or asynchronously, you can either **`await`** the service or manage the response within the **`then()`** block. Subsequently, you can dispatch an event to the legacy platform.
 
 Both scenarios are illustrated below:
 
@@ -187,7 +187,7 @@ endpoint.functions.asyncDownloadFileFromEndpoint = async (endpointRequest) => {
     endpoint.files.download(file.id).then(
         (res) => {
             endpoint.logger.info('File download has completed!');
-            //In this case we return res.toString() because we know the file being downloaded is a .txt. Its not recommended to return the plain buffer to the platform.
+            //In this case we return res.toString() because we know the file being downloaded is a .txt. Its not recommended to return the plain buffer to the legacy platform.
             endpoint.events.send('onDownloadComplete', res.toString(), endpointRequest.id)
         }
     );
@@ -198,7 +198,7 @@ endpoint.functions.syncDownloadFileFromEndpoint = async (endpointRequest) => {
     const file = endpointRequest.params;
     var fileResponse = await endpoint.files.download(file.id);
     endpoint.logger.info('File download has completed!');
-    //In this case we return res.toString() because we know the file being downloaded is a .txt. Its not recommended to return the plain buffer to the platform.
+    //In this case we return res.toString() because we know the file being downloaded is a .txt. Its not recommended to return the plain buffer to the legacy platform.
     return { fileContents: fileResponse.toString() }
 };
 
@@ -210,7 +210,7 @@ endpoint.functions.uploadFileSyncFromEndpoint = async (endpointRequest) => {
     } catch (error) {
         endpoint.logger.error('Couldn\'t download the file from [' + fileUrl + '].', error);
     }
-    //And upload it to the platform
+    //And upload it to the legacy platform
     var fileInfo = await endpoint.files.upload('somefile.pdf', downloadResponse.data);
     //The info is returned to the app synchronously
     return fileInfo;
@@ -222,7 +222,7 @@ endpoint.functions.uploadFileAsyncFromEndpoint = (endpointRequest) => {
     //We download the dummy file from an HTTP request
     endpoint.httpModule.get(fileUrl).then(
         (downloadResponse) => {
-            //And upload it to the platform
+            //And upload it to the legacy platform
             endpoint.files.upload('somefile.pdf', downloadResponse.data).then(
                 (fileInfo) => {
                     //In this case, the info will be sent asynchronously via events
@@ -230,7 +230,7 @@ endpoint.functions.uploadFileAsyncFromEndpoint = (endpointRequest) => {
                 }
             ).catch(
                 (err) => {
-                    endpoint.logger.error('Couldn\'t upload the file to platform.', err);
+                    endpoint.logger.error('Couldn\'t upload the file to legacy platform.', err);
                 }
             );
         }
@@ -240,7 +240,7 @@ endpoint.functions.uploadFileAsyncFromEndpoint = (endpointRequest) => {
         }
     );
 
-    return { msg: 'A file will be downloaded and then uploaded to the platform. This processing will be made asynchronously. An event will be fired when the download/upload is complete.' }
+    return { msg: 'A file will be downloaded and then uploaded to the legacy platform. This processing will be made asynchronously. An event will be fired when the download/upload is complete.' }
 };
 ```
 <br>
@@ -385,5 +385,5 @@ Please note that we are making the assumption that you are utilizing the skeleto
 
 ## **Additional examples**
 
-The Slingr platform boasts an array of pre-developed endpoints, providing numerous features within the endpoint framework. To explore further functionalities within the endpoint framework, consider browsing through [this repository](https://github.com/slingr-stack).
+The Legacy Platform boasts an array of pre-developed endpoints, providing numerous features within the endpoint framework. To explore further functionalities within the endpoint framework, consider browsing through [this repository](https://github.com/slingr-stack).
 
