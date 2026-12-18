@@ -11,7 +11,7 @@ menu:
 toc: true
 weight: 3
 ---
-Apps can be managed in the [Legacy Platform Developer Portal](https://developer-portal.slingr.io).
+Apps can be managed in the [Legacy Platform Developer Portal](https://developer-portal.slingrs.io/).
 From there, you will be able to manage apps, endpoints, organizations, handle developer permissions,
 set up billing, and view invoices, etc.
 
